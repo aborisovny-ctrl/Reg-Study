@@ -49,7 +49,7 @@
         {
           "id": "1-8",
           "title": "Advance payments",
-          "answer": "Eligible accrual advance payments may generally be deferred to the next tax year; advance rent generally taxable at receipt.",
+          "answer": "Full inclusion: all taxable when received. Eligible deferral: earned/applicable book revenue in receipt year; remaining amount next year. Advance rent generally taxable on receipt.",
           "question": "How long can qualifying advance payments be deferred? What about rent?"
         },
         {
@@ -109,7 +109,7 @@
         {
           "id": "1-18",
           "title": "Passive losses",
-          "answer": "Generally offset passive income only. Active rental real estate participation may permit up to $25,000 allowance, subject to phaseout.",
+          "answer": "Passive losses generally offset passive income. Active rental participation: special $25,000 allowance, generally phased out from $100,000 to $150,000 MAGI; special MFS rules.",
           "question": "How are passive losses treated and what is the rental exception?"
         },
         {
@@ -127,13 +127,13 @@
         {
           "id": "1-21",
           "title": "SALT",
-          "answer": "2026 general cap $40,400 ($20,200 MFS); high-income phaseout applies.",
+          "answer": "2026 SALT cap $40,400 ($20,200 MFS); reduced by 30% of MAGI above $505,000 ($252,500 MFS), to minimum $10,000 ($5,000 MFS). Choose income OR sales tax plus eligible property taxes.",
           "question": "What is the 2026 SALT cap?"
         },
         {
           "id": "1-22",
           "title": "QBI",
-          "answer": "Generally up to 20% of QBI, subject to taxable-income and wage/property/SSTB limitations; deduction from AGI, not for AGI.",
+          "answer": "Generally 20% of QBI, limited to 20% of taxable income before QBI less net capital gain (within parentheses). Wage/property and SSTB limitations may apply; eligible active businesses may qualify for $400 minimum.",
           "question": "What is the QBI deduction and where is it taken?"
         },
         {
@@ -151,7 +151,7 @@
         {
           "id": "1-25",
           "title": "Child tax credit",
-          "answer": "2026 maximum $2,200 per qualifying child under 17; refundable portion separately limited. Other dependents credit $500.",
+          "answer": "2026 CTC $2,200 per qualifying child under 17; up to $1,700 refundable subject to earned income and other limits. ODC $500. Phaseout starts $200,000 MAGI ($400,000 MFJ).",
           "question": "What are the CTC and other dependent credit maximums?"
         },
         {
@@ -181,8 +181,218 @@
         {
           "id": "1-30",
           "title": "Estimated tax",
-          "answer": "Generally 90% current or 100% prior-year tax (110% for qualifying higher income); generally no penalty if balance owed < $1,000.",
+          "answer": "Generally lesser of 90% current tax or 100% prior tax (110% if prior AGI >$150,000; $75,000 MFS). No penalty generally if tax after withholding/refundable credits <$1,000. Installments April, June, September, January.",
           "question": "What are the individual estimated tax safe harbors?"
+        },
+        {
+          "id": "1-31",
+          "title": "Constructive receipt",
+          "answer": "Funds made available without substantial restriction; voluntarily delaying collection does not postpone tax.",
+          "question": "When is income constructively received?"
+        },
+        {
+          "id": "1-32",
+          "title": "Abandoned spouse",
+          "answer": "Separate return, pays >half home costs, spouse absent final six months, qualifying child lives there >half year, dependency conditions.",
+          "question": "When may a married taxpayer be considered unmarried for HOH?"
+        },
+        {
+          "id": "1-33",
+          "title": "QC tiebreaker",
+          "answer": "Parent before nonparent; between parents, longer residence then higher AGI. Other eligible claimants generally use highest AGI, subject to parent rules.",
+          "question": "Who gets priority for a qualifying child?"
+        },
+        {
+          "id": "1-34",
+          "title": "Assignment of income",
+          "answer": "The person who earns it or owns the income-producing property generally reports it.",
+          "question": "Who pays tax on assigned income?"
+        },
+        {
+          "id": "1-35",
+          "title": "Stock options",
+          "answer": "ISO: generally no regular tax at exercise, possible AMT; qualifying sale gets capital gain treatment. NQSO: exercise spread generally compensation.",
+          "question": "How do ISOs and NQSOs differ?"
+        },
+        {
+          "id": "1-36",
+          "title": "Group-term life insurance",
+          "answer": "First $50,000 coverage; imputed cost above that is generally taxable.",
+          "question": "What employer group life coverage is generally excluded?"
+        },
+        {
+          "id": "1-37",
+          "title": "Fringe benefits",
+          "answer": "Qualifying health insurance, de minimis benefits, working-condition benefits, qualified discounts, and certain meals/lodging.",
+          "question": "Which employer fringe benefits may be excluded?"
+        },
+        {
+          "id": "1-38",
+          "title": "Workers compensation",
+          "answer": "Qualifying workers compensation is generally excluded; unemployment compensation is generally taxable.",
+          "question": "Workers compensation versus unemployment compensation?"
+        },
+        {
+          "id": "1-39",
+          "title": "Return of capital",
+          "answer": "Reduce basis to zero; excess generally capital gain.",
+          "question": "How are nondividend stock distributions taxed?"
+        },
+        {
+          "id": "1-40",
+          "title": "Business startup",
+          "answer": "Up to $5,000 immediately, reduced above $50,000; remainder over 180 months.",
+          "question": "How are qualifying startup costs deducted?"
+        },
+        {
+          "id": "1-41",
+          "title": "Business bad debt",
+          "answer": "Generally no because income was never recognized. Accrual method may deduct a specific worthless receivable.",
+          "question": "Can a cash-method taxpayer deduct an unpaid receivable?"
+        },
+        {
+          "id": "1-42",
+          "title": "Vacation rental",
+          "answer": "Residence rented fewer than 15 days: generally exclude rent, no rental expense deduction.",
+          "question": "What is the short rental exclusion?"
+        },
+        {
+          "id": "1-43",
+          "title": "Mixed-use residence",
+          "answer": "Personal use exceeds greater of 14 days or 10% of fair rental days; special expense limitations apply.",
+          "question": "When does a rental home count as a residence?"
+        },
+        {
+          "id": "1-44",
+          "title": "Passive loss release",
+          "answer": "Fully taxable disposition of entire activity interest to an unrelated party.",
+          "question": "When are suspended passive losses generally released?"
+        },
+        {
+          "id": "1-45",
+          "title": "Farming income",
+          "answer": "Schedule F; net profit generally subject to self-employment tax.",
+          "question": "Where is farming business income reported?"
+        },
+        {
+          "id": "1-46",
+          "title": "Alimony",
+          "answer": "Qualifying pre-2019 agreements: taxable to recipient and deductible to payer. Post-2018 generally neither; child support neither.",
+          "question": "How does divorce date affect alimony treatment?"
+        },
+        {
+          "id": "1-47",
+          "title": "Social Security",
+          "answer": "Up to 50% or 85%, based on provisional income and filing status. Provisional income generally includes AGI excluding benefits, exempt interest and half benefits.",
+          "question": "How much Social Security can be taxable?"
+        },
+        {
+          "id": "1-48",
+          "title": "Annuities",
+          "answer": "Generally payment × exclusion ratio (investment in contract ÷ expected return), subject to recovery limits.",
+          "question": "What part of a nonqualified annuity payment is excluded?"
+        },
+        {
+          "id": "1-49",
+          "title": "Retirement distributions",
+          "answer": "Traditional generally taxable except after-tax basis; qualifying Roth distributions tax-free. Early taxable withdrawals may incur 10% additional tax.",
+          "question": "Traditional vs Roth retirement distributions?"
+        },
+        {
+          "id": "1-50",
+          "title": "Scholarships",
+          "answer": "Degree candidate's qualified tuition, required fees, books and supplies; generally not room and board or payment for services.",
+          "question": "Which scholarships are generally tax-free?"
+        },
+        {
+          "id": "1-51",
+          "title": "Debt cancellation",
+          "answer": "Bankruptcy or insolvency up to insolvency amount, among other exceptions; tax attributes may be reduced.",
+          "question": "When can cancelled debt be excluded?"
+        },
+        {
+          "id": "1-52",
+          "title": "Tax benefit rule",
+          "answer": "Only to extent the earlier deduction generated a tax benefit.",
+          "question": "When is a recovered deduction taxable?"
+        },
+        {
+          "id": "1-53",
+          "title": "IRA",
+          "answer": "2026 $7,500 total traditional and Roth, $1,100 extra age 50+; compensation and income restrictions apply.",
+          "question": "What is the general IRA contribution rule?"
+        },
+        {
+          "id": "1-54",
+          "title": "Mortgage interest",
+          "answer": "Generally qualifying acquisition debt up to $750,000 for post-2017 debt; older debt may have higher limits. Home equity debt must meet use rules.",
+          "question": "What home debt qualifies for the mortgage interest deduction?"
+        },
+        {
+          "id": "1-55",
+          "title": "Investment interest",
+          "answer": "Generally net investment income; unused deduction carries forward.",
+          "question": "How is investment interest limited?"
+        },
+        {
+          "id": "1-56",
+          "title": "Individual charity",
+          "answer": "Cash 60% AGI, ordinary-income property 50%, long-term capital gain property 30% for qualifying public charities; 0.5% aggregate AGI floor applies to itemizers.",
+          "question": "What are general 2026 charitable deduction limits?"
+        },
+        {
+          "id": "1-57",
+          "title": "Charity valuation",
+          "answer": "Ordinary-income property: generally lower of basis or FMV; qualifying long-term gain property generally FMV, subject to exceptions.",
+          "question": "How is donated property generally valued?"
+        },
+        {
+          "id": "1-58",
+          "title": "QBI exclusions",
+          "answer": "Capital gains, most nonbusiness investment income, S-corp shareholder wages and guaranteed payments for services.",
+          "question": "What is not QBI?"
+        },
+        {
+          "id": "1-59",
+          "title": "QBI wage limit",
+          "answer": "Greater of 50% W-2 wages or 25% W-2 wages + 2.5% qualified property UBIA; income phase-in applies.",
+          "question": "What is the full wage/property limitation?"
+        },
+        {
+          "id": "1-60",
+          "title": "SSTB",
+          "answer": "Generally unavailable. Engineering and architecture are not SSTBs for this rule.",
+          "question": "What happens to SSTB deduction above upper threshold?"
+        },
+        {
+          "id": "1-61",
+          "title": "QBI minimum",
+          "answer": "Eligible materially participating businesses with at least $1,000 qualifying QBI may qualify for $400 minimum.",
+          "question": "What is the 2026 minimum deduction rule?"
+        },
+        {
+          "id": "1-62",
+          "title": "Qualified overtime",
+          "answer": "FLSA-required premium above regular pay, not all overtime wages; cap and income phaseout apply.",
+          "question": "Which overtime qualifies for the temporary deduction?"
+        },
+        {
+          "id": "1-63",
+          "title": "Education credits",
+          "answer": "100% first $2,000 plus 25% next $2,000; $2,500 maximum per student, subject to eligibility.",
+          "question": "What is AOTC calculation?"
+        },
+        {
+          "id": "1-64",
+          "title": "Dependent care credit",
+          "answer": "Generally $3,000 one qualifying person or $6,000 two or more; apply eligible percentage, income and employer benefit coordination.",
+          "question": "What expense limits apply?"
+        },
+        {
+          "id": "1-65",
+          "title": "NIIT",
+          "answer": "3.8% on lesser of net investment income or excess MAGI over $200k single/HOH, $250k MFJ/QSS, $125k MFS.",
+          "question": "What income thresholds apply to NIIT?"
         }
       ]
     },
@@ -291,6 +501,66 @@
           "title": "Amortization",
           "answer": "Qualifying acquired §197 intangibles generally amortized over 15 years.",
           "question": "What is the §197 amortization period?"
+        },
+        {
+          "id": "2-18",
+          "title": "Capital netting",
+          "answer": "Net short-term and long-term separately, then offset opposite signs. Individuals carry forward unused losses retaining character.",
+          "question": "How are capital gains and losses netted?"
+        },
+        {
+          "id": "2-19",
+          "title": "Home sale exclusion",
+          "answer": "Generally $250,000 single/$500,000 qualifying joint; ownership and use for two of previous five years, subject to other requirements.",
+          "question": "What is the main home gain exclusion?"
+        },
+        {
+          "id": "2-20",
+          "title": "Personal-use property",
+          "answer": "Generally no; gains generally taxable unless an exclusion applies.",
+          "question": "Are personal asset sale losses deductible?"
+        },
+        {
+          "id": "2-21",
+          "title": "Related-party loss",
+          "answer": "Generally disallowed; later qualifying buyer gain may be reduced by the disallowed loss, not below zero.",
+          "question": "How is a related-party sale loss treated?"
+        },
+        {
+          "id": "2-22",
+          "title": "Worthless securities",
+          "answer": "Generally deemed sold on final day of year it becomes totally worthless.",
+          "question": "When is a worthless security loss recognized?"
+        },
+        {
+          "id": "2-23",
+          "title": "Personal bad debt",
+          "answer": "Short-term capital loss when bona fide debt is wholly worthless.",
+          "question": "What is character of a worthless nonbusiness debt?"
+        },
+        {
+          "id": "2-24",
+          "title": "Capitalization",
+          "answer": "Generally capitalize direct and allocable indirect production/acquisition costs; eligible small businesses exempt.",
+          "question": "What does UNICAP require?"
+        },
+        {
+          "id": "2-25",
+          "title": "ADS",
+          "answer": "Generally straight-line over prescribed ADS lives; required in specified circumstances or elective.",
+          "question": "How does ADS differ from regular MACRS?"
+        },
+        {
+          "id": "2-26",
+          "title": "Research costs",
+          "answer": "Qualifying domestic research generally immediately deductible under updated law; foreign research generally amortized 15 years.",
+          "question": "Domestic versus foreign research costs?"
+        },
+        {
+          "id": "2-27",
+          "title": "Depletion",
+          "answer": "Cost: basis per recoverable unit times units sold; percentage: statutory percentage of gross income, subject to limits.",
+          "question": "Cost versus percentage depletion?"
         }
       ]
     },
@@ -331,7 +601,7 @@
         {
           "id": "3-6",
           "title": "Charitable contributions",
-          "answer": "2026 general corporate band: 1% floor to 10% ceiling of applicable taxable income; special carryforward rules.",
+          "answer": "2026 corporate charitable deduction generally applies to contributions within the 1%–10% adjusted taxable income band; special five-year carryforward rules.",
           "question": "What is the 2026 corporate charitable deduction band?"
         },
         {
@@ -363,6 +633,30 @@
           "title": "Other taxes",
           "answer": "Accumulated earnings tax and personal holding company tax generally 20% when applicable.",
           "question": "What are the AET and PHC tax rates?"
+        },
+        {
+          "id": "3-12",
+          "title": "Organization costs",
+          "answer": "Separate $5,000 initial deductions reduced above $50,000 each; remainder over 180 months.",
+          "question": "How are corporate startup and organization costs deducted?"
+        },
+        {
+          "id": "3-13",
+          "title": "DRD calculation",
+          "answer": "$26,000 before taxable-income limitation, unless NOL exception applies.",
+          "question": "What is DRD on $40,000 of qualifying dividends with 25% ownership?"
+        },
+        {
+          "id": "3-14",
+          "title": "Corporate estimated tax",
+          "answer": "Generally months 4, 6, 9 and 12 if expected tax ≥$500; large corporations have special rules.",
+          "question": "When do C corporations pay estimated taxes?"
+        },
+        {
+          "id": "3-15",
+          "title": "Book-tax reconciliation",
+          "answer": "Add federal income tax, nondeductible expenses; subtract tax-exempt income and extra tax depreciation; reverse other book-tax differences.",
+          "question": "What are typical M-1 adjustments?"
         }
       ]
     },
@@ -421,7 +715,7 @@
         {
           "id": "4-9",
           "title": "AAA vs. E&P",
-          "answer": "AAA tracks accumulated S taxable income with statutory adjustments; E&P relates to C-corp earnings. Distribution ordering matters.",
+          "answer": "AAA tracks accumulated S-corp taxable earnings; AEP tracks C-corp earnings. If AEP exists, general distribution order: AAA, taxable dividend to extent of AEP, then remaining stock basis and capital gain; elections can alter order.",
           "question": "How does AAA differ from accumulated E&P?"
         },
         {
@@ -429,6 +723,30 @@
           "title": "Termination",
           "answer": "Loss of eligibility or valid revocation may terminate S election; consider effective date and allocation.",
           "question": "What can terminate an S election?"
+        },
+        {
+          "id": "4-11",
+          "title": "Separate items",
+          "answer": "Tax treatment depends on shareholder's circumstances, e.g. capital gains, charity and credits.",
+          "question": "Why are some S-corp K-1 items separately stated?"
+        },
+        {
+          "id": "4-12",
+          "title": "Shareholder benefits",
+          "answer": "Generally partner-like treatment; qualifying health premiums may be included in compensation with possible SE health deduction.",
+          "question": "How are fringe benefits for >2% S-corp shareholders treated?"
+        },
+        {
+          "id": "4-13",
+          "title": "Debt basis restoration",
+          "answer": "Subsequent net increases generally restore reduced debt basis before increasing stock basis.",
+          "question": "What happens after losses reduce S-corp debt basis?"
+        },
+        {
+          "id": "4-14",
+          "title": "Debt repayment",
+          "answer": "Repayment exceeding adjusted debt basis may produce taxable gain.",
+          "question": "What if S-corp repays a loan with reduced basis?"
         }
       ]
     },
@@ -489,6 +807,36 @@
           "title": "Liabilities",
           "answer": "Allocated partnership liabilities can increase outside basis, unlike ordinary S-corp third-party debt.",
           "question": "How do partnership liabilities affect outside basis?"
+        },
+        {
+          "id": "5-10",
+          "title": "Partnership elections",
+          "answer": "Generally accounting, inventory and depreciation methods, tax year, §179, installment treatment and §754.",
+          "question": "Which elections are made by partnership?"
+        },
+        {
+          "id": "5-11",
+          "title": "Section 754",
+          "answer": "Permits specified inside basis adjustments upon partnership interest transfer or property distribution.",
+          "question": "What does §754 election do?"
+        },
+        {
+          "id": "5-12",
+          "title": "Partner fringe benefits",
+          "answer": "Generally guaranteed payment income, with possible self-employed health deduction FOR AGI.",
+          "question": "How are partner health premiums treated?"
+        },
+        {
+          "id": "5-13",
+          "title": "Cash distribution",
+          "answer": "Cash including deemed cash from liability relief above outside basis generally triggers capital gain.",
+          "question": "When does a partnership cash distribution trigger gain?"
+        },
+        {
+          "id": "5-14",
+          "title": "Property distribution",
+          "answer": "Partnership carryover basis, limited by remaining outside basis after cash; exceptions apply.",
+          "question": "General basis of nonliquidating partnership property distribution?"
         }
       ]
     },
@@ -555,6 +903,18 @@
           "title": "Revocation",
           "answer": "Failure to file required annual returns for three consecutive years generally causes automatic revocation.",
           "question": "When does nonfiling trigger automatic revocation?"
+        },
+        {
+          "id": "7-6",
+          "title": "Exempt organization application",
+          "answer": "Generally Form 1023 or eligible 1023-EZ; 27-month deadline for retroactive recognition, with exceptions.",
+          "question": "What is the usual §501(c)(3) recognition process?"
+        },
+        {
+          "id": "7-7",
+          "title": "Unrelated business income",
+          "answer": "Yes, regularly conducted unrelated business activities may generate UBTI; Form 990-T when required.",
+          "question": "Can a tax-exempt organization owe income tax?"
         }
       ]
     },
@@ -585,6 +945,12 @@
           "title": "Traditional UDITPA",
           "answer": "Average of sales, payroll and property factors; states may use different weighting or single sales factor.",
           "question": "What is traditional three-factor apportionment?"
+        },
+        {
+          "id": "8-5",
+          "title": "P.L. 86-272",
+          "answer": "Certain solicitation of tangible-goods orders approved and fulfilled outside state from state net income tax; not general sales tax protection.",
+          "question": "What does P.L. 86-272 generally protect?"
         }
       ]
     },
@@ -651,6 +1017,36 @@
           "title": "Client errors",
           "answer": "Promptly advise client of known error/omission and consequences; confidentiality generally remains applicable.",
           "question": "What must a practitioner do upon discovering a client's tax error?"
+        },
+        {
+          "id": "9-11",
+          "title": "Tax positions",
+          "answer": "Reasonable basis below substantial authority; more likely than not means >50%. Disclosure and special shelter rules matter.",
+          "question": "What are the relative tax position standards?"
+        },
+        {
+          "id": "9-12",
+          "title": "Reportable transactions",
+          "answer": "IRS-designated transactions requiring disclosure, including listed, confidential, contractual protection, certain losses and transactions of interest.",
+          "question": "What are reportable transactions?"
+        },
+        {
+          "id": "9-13",
+          "title": "Client information",
+          "answer": "Generally in good faith, but inquire into obvious inconsistencies, errors or omissions.",
+          "question": "Can a preparer rely on client information?"
+        },
+        {
+          "id": "9-14",
+          "title": "Conflicts",
+          "answer": "Only when permitted by law, competent/diligent representation reasonably possible, and each affected client consents in writing.",
+          "question": "Can a practitioner represent conflicting clients?"
+        },
+        {
+          "id": "9-15",
+          "title": "Reasonable cause",
+          "answer": "Reasonable cause and good faith, depending on the penalty and facts.",
+          "question": "What can excuse certain tax penalties?"
         }
       ]
     },
@@ -693,6 +1089,18 @@
           "title": "Collection",
           "answer": "Generally 10 years after assessment, subject to suspension/extension.",
           "question": "What is the ordinary IRS collection period?"
+        },
+        {
+          "id": "10-7",
+          "title": "Deficiency notice",
+          "answer": "Generally 90 days, or 150 days if addressed outside US; special rules apply.",
+          "question": "How long to petition Tax Court for deficiency?"
+        },
+        {
+          "id": "10-8",
+          "title": "Small tax case",
+          "answer": "$50,000 per tax year; simplified procedure, generally no appeal or precedent.",
+          "question": "What is general small Tax Court case limit?"
         }
       ]
     },
@@ -735,6 +1143,12 @@
           "title": "Discipline",
           "answer": "State boards, professional bodies and federal authorities can sanction within their jurisdiction.",
           "question": "Who can discipline an accountant?"
+        },
+        {
+          "id": "11-7",
+          "title": "Criminal liability",
+          "answer": "Willful offenses such as aiding fraudulent returns or tax evasion; proof beyond reasonable doubt.",
+          "question": "When can a CPA face criminal liability?"
         }
       ]
     },
@@ -801,6 +1215,30 @@
           "title": "Remedies",
           "answer": "Compensatory, qualifying consequential/liquidated damages, restitution, specific performance; mitigate losses.",
           "question": "What are common contract remedies and the mitigation rule?"
+        },
+        {
+          "id": "12-11",
+          "title": "Offer termination",
+          "answer": "Revocation, rejection, counteroffer, lapse, death/incapacity or illegality; exceptions for options.",
+          "question": "How does an offer terminate?"
+        },
+        {
+          "id": "12-12",
+          "title": "Parol evidence",
+          "answer": "Prior or contemporaneous contradictory agreements to final integrated writing; exceptions include fraud, ambiguity and later modifications.",
+          "question": "What does parol evidence rule exclude?"
+        },
+        {
+          "id": "12-13",
+          "title": "Discharge",
+          "answer": "Performance, agreement, material breach, impossibility, frustration or operation of law where applicable.",
+          "question": "How may contract duties end?"
+        },
+        {
+          "id": "12-14",
+          "title": "Liquidated damages",
+          "answer": "Reasonable estimate of difficult-to-measure damages, not penalty.",
+          "question": "When are liquidated damages enforceable?"
         }
       ]
     },
@@ -873,6 +1311,24 @@
           "title": "Limitations",
           "answer": "Generally 4 years for UCC sales contract.",
           "question": "What is the general UCC sales statute of limitations?"
+        },
+        {
+          "id": "13-12",
+          "title": "Risk without carrier",
+          "answer": "Merchant seller: buyer receipt. Nonmerchant: tender, absent contrary terms or breach.",
+          "question": "When does risk pass without a carrier?"
+        },
+        {
+          "id": "13-13",
+          "title": "Warranty disclaimer",
+          "answer": "Merchantability must generally be mentioned; written disclaimer conspicuous. Fitness disclaimer generally written/conspicuous; as-is may suffice.",
+          "question": "How are implied warranties disclaimed?"
+        },
+        {
+          "id": "13-14",
+          "title": "Product liability",
+          "answer": "Negligence, warranty breach and strict products liability.",
+          "question": "What are main product liability theories?"
         }
       ]
     },
@@ -927,6 +1383,12 @@
           "title": "Termination",
           "answer": "Agreement, revocation or operation of law; notice may eliminate lingering apparent authority.",
           "question": "How can agency terminate and why does notice matter?"
+        },
+        {
+          "id": "14-9",
+          "title": "Agency notice",
+          "answer": "Actual notice to prior dealing parties; appropriate notice to others; exceptions apply.",
+          "question": "How to terminate lingering apparent authority?"
         }
       ]
     },
@@ -981,6 +1443,36 @@
           "title": "Proceeds",
           "answer": "Distribute according to statutory priority; account for surplus and possible deficiency.",
           "question": "How are collateral sale proceeds handled?"
+        },
+        {
+          "id": "15-9",
+          "title": "Collateral types",
+          "answer": "Consumer goods, equipment, farm products and inventory; determined by debtor use.",
+          "question": "What are four categories of goods collateral?"
+        },
+        {
+          "id": "15-10",
+          "title": "Equipment PMSI",
+          "answer": "Generally within 20 days of debtor receiving possession.",
+          "question": "When must equipment PMSI be perfected for priority?"
+        },
+        {
+          "id": "15-11",
+          "title": "Inventory PMSI",
+          "answer": "Perfect before debtor receives inventory; required advance notice to conflicting secured parties.",
+          "question": "What is necessary for inventory PMSI priority?"
+        },
+        {
+          "id": "15-12",
+          "title": "Financing statement",
+          "answer": "Generally five years; continuation within last six months.",
+          "question": "How long does standard financing statement last?"
+        },
+        {
+          "id": "15-13",
+          "title": "Buyer in ordinary course",
+          "answer": "Generally yes, for interest created by seller; farm products exception.",
+          "question": "Can buyer in ordinary course take free of security interest?"
         }
       ]
     },
@@ -1041,6 +1533,30 @@
           "title": "Discharge exceptions",
           "answer": "Certain taxes, domestic support, fraud debts and most student loans absent qualifying relief.",
           "question": "Name common debts excepted from discharge."
+        },
+        {
+          "id": "16-10",
+          "title": "Involuntary petition",
+          "answer": "Generally Chapters 7 and 11, not 13; debtor and creditor conditions apply.",
+          "question": "Which bankruptcy chapters allow involuntary petitions?"
+        },
+        {
+          "id": "16-11",
+          "title": "Fraudulent transfer",
+          "answer": "Trustee may avoid qualifying intent-to-defraud or undervalue transfers with statutory conditions; federal lookback generally two years.",
+          "question": "What is the bankruptcy fraudulent transfer concept?"
+        },
+        {
+          "id": "16-12",
+          "title": "Preference defense",
+          "answer": "Ordinary course, contemporaneous new value, subsequent new value and other statutory exceptions.",
+          "question": "What transfers may be protected from preference avoidance?"
+        },
+        {
+          "id": "16-13",
+          "title": "Denial of discharge",
+          "answer": "Concealment, false oath, unjustified record failures or disobeying court orders, among others.",
+          "question": "What misconduct may deny Chapter 7 discharge?"
         }
       ]
     },
@@ -1095,6 +1611,12 @@
           "title": "Defenses",
           "answer": "Unauthorized material modification, impaired collateral and other defenses can reduce/discharge liability.",
           "question": "What defenses may reduce surety liability?"
+        },
+        {
+          "id": "17-9",
+          "title": "FDCPA",
+          "answer": "Covered consumer debt collectors cannot use harassment, deception or unfair practices.",
+          "question": "What does FDCPA prohibit?"
         }
       ]
     },
@@ -1161,6 +1683,48 @@
           "title": "Dissolution",
           "answer": "Wind up, satisfy creditors, distribute remaining assets.",
           "question": "What is the business dissolution sequence?"
+        },
+        {
+          "id": "18-11",
+          "title": "Partner authority",
+          "answer": "Ordinary-course acts generally bind unless lack of authority known; extraordinary acts require authorization.",
+          "question": "When can partner bind partnership?"
+        },
+        {
+          "id": "18-12",
+          "title": "New partner liability",
+          "answer": "Generally no; partnership assets remain liable.",
+          "question": "Is incoming partner personally liable for earlier debts?"
+        },
+        {
+          "id": "18-13",
+          "title": "Dissociation",
+          "answer": "No. May continue with buyout; prior liabilities and notice rules remain relevant.",
+          "question": "Does partner leaving always dissolve partnership?"
+        },
+        {
+          "id": "18-14",
+          "title": "Joint venture",
+          "answer": "Limited undertaking with partnership-like rights and duties.",
+          "question": "What is a joint venture?"
+        },
+        {
+          "id": "18-15",
+          "title": "Corporate formation defects",
+          "answer": "De facto corporation and corporation by estoppel where recognized.",
+          "question": "What doctrines address defective incorporation?"
+        },
+        {
+          "id": "18-16",
+          "title": "Veil piercing",
+          "answer": "Exceptional misuse of entity, fraud, commingling or similar factors under state law.",
+          "question": "When can limited liability be lost?"
+        },
+        {
+          "id": "18-17",
+          "title": "Merger",
+          "answer": "Surviving corporation generally succeeds to assets/liabilities; approvals and possible appraisal rights.",
+          "question": "What happens in statutory merger?"
         }
       ]
     },
@@ -1177,7 +1741,7 @@
         {
           "id": "19-2",
           "title": "FUTA",
-          "answer": "Employer-paid federal unemployment tax; eligible state credits reduce effective rate.",
+          "answer": "Employer FUTA generally 6% on first $7,000 wages per employee, with up to 5.4% state credit; 0.6% effective rate with full credit.",
           "question": "Who pays FUTA and what reduces it?"
         },
         {
@@ -1203,6 +1767,54 @@
           "title": "FCPA",
           "answer": "Prohibits qualifying foreign-official bribery; applicable accounting and internal control requirements.",
           "question": "What does the Foreign Corrupt Practices Act regulate?"
+        },
+        {
+          "id": "19-7",
+          "title": "Workers compensation",
+          "answer": "Generally no-fault benefits for work injuries, ordinarily exclusive remedy against employer; exceptions apply.",
+          "question": "What is workers compensation?"
+        },
+        {
+          "id": "19-8",
+          "title": "Discrimination laws",
+          "answer": "Title VII protected classes; ADEA age 40+; ADA disability; Equal Pay Act sex-based pay discrimination; GINA genetic information.",
+          "question": "What protections do employment discrimination laws provide?"
+        },
+        {
+          "id": "19-9",
+          "title": "OSHA",
+          "answer": "Establishes and enforces workplace safety standards.",
+          "question": "What does OSHA do?"
+        },
+        {
+          "id": "19-10",
+          "title": "FLSA",
+          "answer": "Covered nonexempt employees generally earn 1.5 times regular rate for hours over 40 per workweek.",
+          "question": "What is basic overtime requirement?"
+        },
+        {
+          "id": "19-11",
+          "title": "ERISA",
+          "answer": "Minimum standards, fiduciary duties and protections for covered private employee benefit plans.",
+          "question": "What does ERISA regulate?"
+        },
+        {
+          "id": "19-12",
+          "title": "COBRA",
+          "answer": "Continuation of qualifying group health coverage after certain events, often 18 months, generally at participant expense.",
+          "question": "What is COBRA?"
+        },
+        {
+          "id": "19-13",
+          "title": "Employee vs contractor",
+          "answer": "Employers generally withhold payroll/income tax for employees; genuine contractors manage their own taxes. Control and relationship matter.",
+          "question": "Why does worker classification matter?"
+        },
+        {
+          "id": "19-14",
+          "title": "Antitrust",
+          "answer": "Horizontal price fixing, bid rigging and market allocation.",
+          "question": "What are classic per se violations?"
         }
       ]
     }
@@ -1254,7 +1866,7 @@
       "id": "1-8",
       "module": 1,
       "front": "How long can qualifying advance payments be deferred? What about rent?",
-      "back": "Eligible accrual advance payments may generally be deferred to the next tax year; advance rent generally taxable at receipt."
+      "back": "Full inclusion: all taxable when received. Eligible deferral: earned/applicable book revenue in receipt year; remaining amount next year. Advance rent generally taxable on receipt."
     },
     {
       "id": "1-9",
@@ -1314,7 +1926,7 @@
       "id": "1-18",
       "module": 1,
       "front": "How are passive losses treated and what is the rental exception?",
-      "back": "Generally offset passive income only. Active rental real estate participation may permit up to $25,000 allowance, subject to phaseout."
+      "back": "Passive losses generally offset passive income. Active rental participation: special $25,000 allowance, generally phased out from $100,000 to $150,000 MAGI; special MFS rules."
     },
     {
       "id": "1-19",
@@ -1332,13 +1944,13 @@
       "id": "1-21",
       "module": 1,
       "front": "What is the 2026 SALT cap?",
-      "back": "2026 general cap $40,400 ($20,200 MFS); high-income phaseout applies."
+      "back": "2026 SALT cap $40,400 ($20,200 MFS); reduced by 30% of MAGI above $505,000 ($252,500 MFS), to minimum $10,000 ($5,000 MFS). Choose income OR sales tax plus eligible property taxes."
     },
     {
       "id": "1-22",
       "module": 1,
       "front": "What is the QBI deduction and where is it taken?",
-      "back": "Generally up to 20% of QBI, subject to taxable-income and wage/property/SSTB limitations; deduction from AGI, not for AGI."
+      "back": "Generally 20% of QBI, limited to 20% of taxable income before QBI less net capital gain (within parentheses). Wage/property and SSTB limitations may apply; eligible active businesses may qualify for $400 minimum."
     },
     {
       "id": "1-23",
@@ -1356,7 +1968,7 @@
       "id": "1-25",
       "module": 1,
       "front": "What are the CTC and other dependent credit maximums?",
-      "back": "2026 maximum $2,200 per qualifying child under 17; refundable portion separately limited. Other dependents credit $500."
+      "back": "2026 CTC $2,200 per qualifying child under 17; up to $1,700 refundable subject to earned income and other limits. ODC $500. Phaseout starts $200,000 MAGI ($400,000 MFJ)."
     },
     {
       "id": "1-26",
@@ -1386,919 +1998,217 @@
       "id": "1-30",
       "module": 1,
       "front": "What are the individual estimated tax safe harbors?",
-      "back": "Generally 90% current or 100% prior-year tax (110% for qualifying higher income); generally no penalty if balance owed < $1,000."
+      "back": "Generally lesser of 90% current tax or 100% prior tax (110% if prior AGI >$150,000; $75,000 MFS). No penalty generally if tax after withholding/refundable credits <$1,000. Installments April, June, September, January."
     },
     {
-      "id": "2-1",
-      "module": 2,
-      "front": "What is the adjusted basis formula?",
-      "back": "Cost + capital improvements − depreciation allowed or allowable."
+      "id": "1-31",
+      "module": 1,
+      "front": "When is income constructively received?",
+      "back": "Funds made available without substantial restriction; voluntarily delaying collection does not postpone tax."
     },
     {
-      "id": "2-2",
-      "module": 2,
-      "front": "What are the gain and loss bases for gifted property?",
-      "back": "Gain: donor basis; loss: lower of donor basis or gift-date FMV. Between dual bases: no gain/loss. Gift-tax basis adjustment may apply."
+      "id": "1-32",
+      "module": 1,
+      "front": "When may a married taxpayer be considered unmarried for HOH?",
+      "back": "Separate return, pays >half home costs, spouse absent final six months, qualifying child lives there >half year, dependency conditions."
     },
     {
-      "id": "2-3",
-      "module": 2,
-      "front": "What is the inherited asset basis and holding period?",
-      "back": "Generally date-of-death FMV (alternate valuation may apply). Capital gain holding period generally long-term."
+      "id": "1-33",
+      "module": 1,
+      "front": "Who gets priority for a qualifying child?",
+      "back": "Parent before nonparent; between parents, longer residence then higher AGI. Other eligible claimants generally use highest AGI, subject to parent rules."
     },
     {
-      "id": "2-4",
-      "module": 2,
-      "front": "What is depreciation basis when converting personal property to business use?",
-      "back": "Depreciation basis generally lower of adjusted basis or FMV at conversion."
+      "id": "1-34",
+      "module": 1,
+      "front": "Who pays tax on assigned income?",
+      "back": "The person who earns it or owns the income-producing property generally reports it."
     },
     {
-      "id": "2-5",
-      "module": 2,
-      "front": "How do you calculate realized gain or loss?",
-      "back": "Amount realized − adjusted basis. Amount realized generally includes debt relief less selling expenses."
+      "id": "1-35",
+      "module": 1,
+      "front": "How do ISOs and NQSOs differ?",
+      "back": "ISO: generally no regular tax at exercise, possible AMT; qualifying sale gets capital gain treatment. NQSO: exercise spread generally compensation."
     },
     {
-      "id": "2-6",
-      "module": 2,
-      "front": "What are the capital gain holding periods and individual loss limit?",
-      "back": "Short-term ≤1 year; long-term >1 year. Individual net loss deduction $3,000 ($1,500 MFS); carry unused loss forward."
+      "id": "1-36",
+      "module": 1,
+      "front": "What employer group life coverage is generally excluded?",
+      "back": "First $50,000 coverage; imputed cost above that is generally taxable."
     },
     {
-      "id": "2-7",
-      "module": 2,
-      "front": "How do C corporations treat net capital losses?",
-      "back": "Offset capital gains only; generally carry back 3 years and forward 5 years."
+      "id": "1-37",
+      "module": 1,
+      "front": "Which employer fringe benefits may be excluded?",
+      "back": "Qualifying health insurance, de minimis benefits, working-condition benefits, qualified discounts, and certain meals/lodging."
     },
     {
-      "id": "2-8",
-      "module": 2,
-      "front": "What triggers a wash sale and what happens to loss?",
-      "back": "Loss generally disallowed when substantially identical securities acquired within 30 days before/after sale; generally added to replacement basis."
+      "id": "1-38",
+      "module": 1,
+      "front": "Workers compensation versus unemployment compensation?",
+      "back": "Qualifying workers compensation is generally excluded; unemployment compensation is generally taxable."
     },
     {
-      "id": "2-9",
-      "module": 2,
-      "front": "Distinguish §1221, §1231, §1245 and §1250.",
-      "back": "§1221 capital assets; §1231 qualifying business property held >1 year; §1245/1250 depreciation recapture rules."
+      "id": "1-39",
+      "module": 1,
+      "front": "How are nondividend stock distributions taxed?",
+      "back": "Reduce basis to zero; excess generally capital gain."
     },
     {
-      "id": "2-10",
-      "module": 2,
-      "front": "What is the difference between realized and recognized gain?",
-      "back": "Realized gain differs from currently recognized gain. Review like-kind real property exchanges, involuntary conversions and related-party loss rules."
+      "id": "1-40",
+      "module": 1,
+      "front": "How are qualifying startup costs deducted?",
+      "back": "Up to $5,000 immediately, reduced above $50,000; remainder over 180 months."
     },
     {
-      "id": "2-11",
-      "module": 2,
-      "front": "How are digital assets treated for tax purposes?",
-      "back": "Treated as property; sale or exchange may trigger taxable gain or loss."
+      "id": "1-41",
+      "module": 1,
+      "front": "Can a cash-method taxpayer deduct an unpaid receivable?",
+      "back": "Generally no because income was never recognized. Accrual method may deduct a specific worthless receivable."
     },
     {
-      "id": "2-12",
-      "module": 2,
-      "front": "What is the depreciation deduction order?",
-      "back": "§179 → bonus depreciation → regular MACRS."
+      "id": "1-42",
+      "module": 1,
+      "front": "What is the short rental exclusion?",
+      "back": "Residence rented fewer than 15 days: generally exclude rent, no rental expense deduction."
     },
     {
-      "id": "2-13",
-      "module": 2,
-      "front": "What are the 2026 §179 limits?",
-      "back": "2026 maximum $2,560,000; dollar-for-dollar phaseout above $4,090,000 purchases. Business taxable-income limit; unused deduction may carry forward."
+      "id": "1-43",
+      "module": 1,
+      "front": "When does a rental home count as a residence?",
+      "back": "Personal use exceeds greater of 14 days or 10% of fair rental days; special expense limitations apply."
     },
     {
-      "id": "2-14",
-      "module": 2,
-      "front": "What is the bonus depreciation rate and income limitation?",
-      "back": "100% for qualifying property acquired and placed in service after Jan 19, 2025. May create NOL."
+      "id": "1-44",
+      "module": 1,
+      "front": "When are suspended passive losses generally released?",
+      "back": "Fully taxable disposition of entire activity interest to an unrelated party."
     },
     {
-      "id": "2-15",
-      "module": 2,
-      "front": "What are common MACRS recovery periods?",
-      "back": "Computers/vehicles generally 5 years; office furniture 7; residential rental 27.5; nonresidential real property 39."
+      "id": "1-45",
+      "module": 1,
+      "front": "Where is farming business income reported?",
+      "back": "Schedule F; net profit generally subject to self-employment tax."
     },
     {
-      "id": "2-16",
-      "module": 2,
-      "front": "When are the MACRS conventions used?",
-      "back": "Personal property half-year unless mid-quarter applies (>40% applicable basis final quarter). Real property mid-month."
+      "id": "1-46",
+      "module": 1,
+      "front": "How does divorce date affect alimony treatment?",
+      "back": "Qualifying pre-2019 agreements: taxable to recipient and deductible to payer. Post-2018 generally neither; child support neither."
     },
     {
-      "id": "2-17",
-      "module": 2,
-      "front": "What is the §197 amortization period?",
-      "back": "Qualifying acquired §197 intangibles generally amortized over 15 years."
+      "id": "1-47",
+      "module": 1,
+      "front": "How much Social Security can be taxable?",
+      "back": "Up to 50% or 85%, based on provisional income and filing status. Provisional income generally includes AGI excluding benefits, exempt interest and half benefits."
     },
     {
-      "id": "3-1",
-      "module": 3,
-      "front": "What are the C-corp rate, return and extension form?",
-      "back": "Federal corporate rate 21%; Form 1120 generally April 15 for calendar year; Form 7004 extension."
+      "id": "1-48",
+      "module": 1,
+      "front": "What part of a nonqualified annuity payment is excluded?",
+      "back": "Generally payment × exclusion ratio (investment in contract ÷ expected return), subject to recovery limits."
     },
     {
-      "id": "3-2",
-      "module": 3,
-      "front": "Why is C-corp income subject to double taxation?",
-      "back": "Entity-level corporate tax; dividends generally taxed again to shareholders."
+      "id": "1-49",
+      "module": 1,
+      "front": "Traditional vs Roth retirement distributions?",
+      "back": "Traditional generally taxable except after-tax basis; qualifying Roth distributions tax-free. Early taxable withdrawals may incur 10% additional tax."
     },
     {
-      "id": "3-3",
-      "module": 3,
-      "front": "What are the dividends-received deduction percentages?",
-      "back": "Domestic corporate ownership <20%: 50%; 20% to <80%: 65%; qualifying affiliated ownership ≥80%: generally 100%."
+      "id": "1-50",
+      "module": 1,
+      "front": "Which scholarships are generally tax-free?",
+      "back": "Degree candidate's qualified tuition, required fees, books and supplies; generally not room and board or payment for services."
     },
     {
-      "id": "3-4",
-      "module": 3,
-      "front": "What is the DRD taxable-income limitation and exception?",
-      "back": "Generally limited by corresponding percentage of taxable income, subject to NOL exception."
+      "id": "1-51",
+      "module": 1,
+      "front": "When can cancelled debt be excluded?",
+      "back": "Bankruptcy or insolvency up to insolvency amount, among other exceptions; tax attributes may be reduced."
     },
     {
-      "id": "3-5",
-      "module": 3,
-      "front": "How are corporate NOLs generally used?",
-      "back": "Post-2017 losses generally carried forward indefinitely; generally up to 80% of taxable income, subject to exceptions."
+      "id": "1-52",
+      "module": 1,
+      "front": "When is a recovered deduction taxable?",
+      "back": "Only to extent the earlier deduction generated a tax benefit."
     },
     {
-      "id": "3-6",
-      "module": 3,
-      "front": "What is the 2026 corporate charitable deduction band?",
-      "back": "2026 general corporate band: 1% floor to 10% ceiling of applicable taxable income; special carryforward rules."
+      "id": "1-53",
+      "module": 1,
+      "front": "What is the general IRA contribution rule?",
+      "back": "2026 $7,500 total traditional and Roth, $1,100 extra age 50+; compensation and income restrictions apply."
     },
     {
-      "id": "3-7",
-      "module": 3,
-      "front": "What is the general §163(j) interest limitation?",
-      "back": "Business interest income + 30% adjusted taxable income + qualifying floor-plan financing interest; small business exception may apply."
+      "id": "1-54",
+      "module": 1,
+      "front": "What home debt qualifies for the mortgage interest deduction?",
+      "back": "Generally qualifying acquisition debt up to $750,000 for post-2017 debt; older debt may have higher limits. Home equity debt must meet use rules."
     },
     {
-      "id": "3-8",
-      "module": 3,
-      "front": "How are corporate bad debts deducted for tax?",
-      "back": "Specific direct write-off generally required; book allowance method generally not permitted for tax."
+      "id": "1-55",
+      "module": 1,
+      "front": "How is investment interest limited?",
+      "back": "Generally net investment income; unused deduction carries forward."
     },
     {
-      "id": "3-9",
-      "module": 3,
-      "front": "How do you reconcile book income to taxable income?",
-      "back": "Add nondeductible book expenses/tax income absent from books. Subtract nontaxable book income/tax deductions not in books."
+      "id": "1-56",
+      "module": 1,
+      "front": "What are general 2026 charitable deduction limits?",
+      "back": "Cash 60% AGI, ordinary-income property 50%, long-term capital gain property 30% for qualifying public charities; 0.5% aggregate AGI floor applies to itemizers."
     },
     {
-      "id": "3-10",
-      "module": 3,
-      "front": "What are Schedules M-1, M-2 and M-3 for C-corps?",
-      "back": "M-1/M-3 reconcile book and tax income; M-2 analyzes unappropriated retained earnings (Form 1120)."
+      "id": "1-57",
+      "module": 1,
+      "front": "How is donated property generally valued?",
+      "back": "Ordinary-income property: generally lower of basis or FMV; qualifying long-term gain property generally FMV, subject to exceptions."
     },
     {
-      "id": "3-11",
-      "module": 3,
-      "front": "What are the AET and PHC tax rates?",
-      "back": "Accumulated earnings tax and personal holding company tax generally 20% when applicable."
+      "id": "1-58",
+      "module": 1,
+      "front": "What is not QBI?",
+      "back": "Capital gains, most nonbusiness investment income, S-corp shareholder wages and guaranteed payments for services."
     },
     {
-      "id": "4-1",
-      "module": 4,
-      "front": "What are the principal S-corp eligibility rules?",
-      "back": "Domestic entity, generally ≤100 eligible shareholders, one class of economic stock rights, generally no nonresident alien shareholders."
+      "id": "1-59",
+      "module": 1,
+      "front": "What is the full wage/property limitation?",
+      "back": "Greater of 50% W-2 wages or 25% W-2 wages + 2.5% qualified property UBIA; income phase-in applies."
     },
     {
-      "id": "4-2",
-      "module": 4,
-      "front": "How and when is S status elected?",
-      "back": "Form 2553, generally within 2 months and 15 days from tax-year start; shareholder consent."
+      "id": "1-60",
+      "module": 1,
+      "front": "What happens to SSTB deduction above upper threshold?",
+      "back": "Generally unavailable. Engineering and architecture are not SSTBs for this rule."
     },
     {
-      "id": "4-3",
-      "module": 4,
-      "front": "What return and deadline apply to S corps?",
-      "back": "Form 1120-S generally March 15 calendar year; Schedule K-1 reports shareholder allocations."
+      "id": "1-61",
+      "module": 1,
+      "front": "What is the 2026 minimum deduction rule?",
+      "back": "Eligible materially participating businesses with at least $1,000 qualifying QBI may qualify for $400 minimum."
     },
     {
-      "id": "4-4",
-      "module": 4,
-      "front": "How are S-corp income and losses allocated?",
-      "back": "Generally per share per day."
+      "id": "1-62",
+      "module": 1,
+      "front": "Which overtime qualifies for the temporary deduction?",
+      "back": "FLSA-required premium above regular pay, not all overtime wages; cap and income phaseout apply."
     },
     {
-      "id": "4-5",
-      "module": 4,
-      "front": "How is S-corp stock basis adjusted?",
-      "back": "Beginning basis + contributions + income − distributions − nondeductible expenses − losses/deductions (general ordering)."
+      "id": "1-63",
+      "module": 1,
+      "front": "What is AOTC calculation?",
+      "back": "100% first $2,000 plus 25% next $2,000; $2,500 maximum per student, subject to eligibility."
     },
     {
-      "id": "4-6",
-      "module": 4,
-      "front": "What creates S-corp shareholder debt basis?",
-      "back": "Bona fide direct shareholder loans create basis; third-party corporate debt or mere guarantees generally do not."
+      "id": "1-64",
+      "module": 1,
+      "front": "What expense limits apply?",
+      "back": "Generally $3,000 one qualifying person or $6,000 two or more; apply eligible percentage, income and employer benefit coordination."
     },
     {
-      "id": "4-7",
-      "module": 4,
-      "front": "What order applies to S-corp loss limits?",
-      "back": "Stock and debt basis → at-risk → passive activity → other applicable individual limits."
-    },
-    {
-      "id": "4-8",
-      "module": 4,
-      "front": "How are S-corp distributions taxed without accumulated E&P?",
-      "back": "Without accumulated C-corp E&P, generally tax-free to stock basis; excess generally capital gain. Debt basis does not shelter distributions."
-    },
-    {
-      "id": "4-9",
-      "module": 4,
-      "front": "How does AAA differ from accumulated E&P?",
-      "back": "AAA tracks accumulated S taxable income with statutory adjustments; E&P relates to C-corp earnings. Distribution ordering matters."
-    },
-    {
-      "id": "4-10",
-      "module": 4,
-      "front": "What can terminate an S election?",
-      "back": "Loss of eligibility or valid revocation may terminate S election; consider effective date and allocation."
-    },
-    {
-      "id": "5-1",
-      "module": 5,
-      "front": "What return and due date apply to partnerships?",
-      "back": "Form 1065 generally March 15 calendar year; K-1 allocates items to partners."
-    },
-    {
-      "id": "5-2",
-      "module": 5,
-      "front": "What is the partnership tax-year selection hierarchy?",
-      "back": "Majority-interest year → common principal-partner year → least aggregate deferral; exceptions apply."
-    },
-    {
-      "id": "5-3",
-      "module": 5,
-      "front": "How is a partner's outside basis adjusted?",
-      "back": "Initial investment + income + increase in liability share − distributions − losses/expenses − decrease in liability share."
-    },
-    {
-      "id": "5-4",
-      "module": 5,
-      "front": "What is inside versus outside basis?",
-      "back": "Inside = partnership's basis in its assets; outside = partner's basis in partnership interest."
-    },
-    {
-      "id": "5-5",
-      "module": 5,
-      "front": "How is contributed partnership property generally treated?",
-      "back": "Generally no immediate gain/loss; carryover inside basis, with exceptions and liability adjustments."
-    },
-    {
-      "id": "5-6",
-      "module": 5,
-      "front": "What is a guaranteed payment and its tax treatment?",
-      "back": "Determined without regard to partnership income; generally ordinary income to recipient, deductible or capitalized by partnership."
-    },
-    {
-      "id": "5-7",
-      "module": 5,
-      "front": "Why must certain partnership items be separately stated?",
-      "back": "Items whose tax effect depends on partner circumstances: capital gains, charity, credits and similar items."
-    },
-    {
-      "id": "5-8",
-      "module": 5,
-      "front": "What is the partnership loss-limitation sequence?",
-      "back": "Outside basis → at-risk → passive activity → other applicable individual limits."
-    },
-    {
-      "id": "5-9",
-      "module": 5,
-      "front": "How do partnership liabilities affect outside basis?",
-      "back": "Allocated partnership liabilities can increase outside basis, unlike ordinary S-corp third-party debt."
-    },
-    {
-      "id": "6-1",
-      "module": 6,
-      "front": "What is default federal classification for a single-member LLC?",
-      "back": "Generally disregarded entity by default."
-    },
-    {
-      "id": "6-2",
-      "module": 6,
-      "front": "What is default federal classification for a multi-member LLC?",
-      "back": "Generally partnership by default."
-    },
-    {
-      "id": "6-3",
-      "module": 6,
-      "front": "Which forms elect corporate or S classification?",
-      "back": "Form 8832 for eligible entity classification; Form 2553 for qualifying S election."
-    },
-    {
-      "id": "6-4",
-      "module": 6,
-      "front": "Is an LLC itself a unique federal tax classification?",
-      "back": "LLC is a legal entity structure, not automatically a separate federal tax classification."
-    },
-    {
-      "id": "7-1",
-      "module": 7,
-      "front": "Name typical qualifying exempt purposes.",
-      "back": "Qualifying religious, charitable, educational, scientific and other purposes under §501(c)."
-    },
-    {
-      "id": "7-2",
-      "module": 7,
-      "front": "How does an organization generally obtain exempt status?",
-      "back": "Appropriate organizational documents and operations; apply for recognition when required."
-    },
-    {
-      "id": "7-3",
-      "module": 7,
-      "front": "How do private foundations differ from public charities?",
-      "back": "Private foundations generally face additional compliance restrictions."
-    },
-    {
-      "id": "7-4",
-      "module": 7,
-      "front": "What activities restrict §501(c)(3) organizations?",
-      "back": "Private inurement prohibited for §501(c)(3); campaign intervention prohibited; lobbying limited."
-    },
-    {
-      "id": "7-5",
-      "module": 7,
-      "front": "When does nonfiling trigger automatic revocation?",
-      "back": "Failure to file required annual returns for three consecutive years generally causes automatic revocation."
-    },
-    {
-      "id": "8-1",
-      "module": 8,
-      "front": "What is tax nexus?",
-      "back": "Sufficient connection for jurisdiction to impose tax; qualifying physical or economic presence may establish nexus."
-    },
-    {
-      "id": "8-2",
-      "module": 8,
-      "front": "What is allocation of income?",
-      "back": "Direct assignment of nonbusiness income to appropriate jurisdiction."
-    },
-    {
-      "id": "8-3",
-      "module": 8,
-      "front": "What is apportionment of income?",
-      "back": "Divide multistate business income using state formula."
-    },
-    {
-      "id": "8-4",
-      "module": 8,
-      "front": "What is traditional three-factor apportionment?",
-      "back": "Average of sales, payroll and property factors; states may use different weighting or single sales factor."
-    },
-    {
-      "id": "9-1",
-      "module": 9,
-      "front": "Compare entity filing deadlines.",
-      "back": "Individuals/C corporations generally 15th day of 4th month; partnerships/S corporations generally 15th day of 3rd month."
-    },
-    {
-      "id": "9-2",
-      "module": 9,
-      "front": "What is the general failure-to-file penalty?",
-      "back": "Generally 5% monthly, maximum 25%, with coordination and exceptions."
-    },
-    {
-      "id": "9-3",
-      "module": 9,
-      "front": "What is the general failure-to-pay penalty?",
-      "back": "Generally 0.5% monthly, maximum 25%, with exceptions."
-    },
-    {
-      "id": "9-4",
-      "module": 9,
-      "front": "What is the typical accuracy-related penalty?",
-      "back": "Generally 20% of qualifying underpayment."
-    },
-    {
-      "id": "9-5",
-      "module": 9,
-      "front": "What is the civil fraud penalty?",
-      "back": "Generally 75% of underpayment attributable to fraud."
-    },
-    {
-      "id": "9-6",
-      "module": 9,
-      "front": "What are the main tax position standards?",
-      "back": "Reasonable basis, substantial authority and more-likely-than-not are different standards; disclosure rules depend on position."
-    },
-    {
-      "id": "9-7",
-      "module": 9,
-      "front": "What is the FBAR reporting threshold?",
-      "back": "Generally required if aggregate foreign account value exceeds $10,000 at any time during calendar year."
-    },
-    {
-      "id": "9-8",
-      "module": 9,
-      "front": "What are key tax preparer responsibilities?",
-      "back": "PTIN, due diligence, signing, confidentiality and applicable retention requirements."
-    },
-    {
-      "id": "9-9",
-      "module": 9,
-      "front": "What topics are governed by Circular 230?",
-      "back": "Competence, diligence, conflicts, permissible fees, advice standards and client duties."
-    },
-    {
-      "id": "9-10",
-      "module": 9,
-      "front": "What must a practitioner do upon discovering a client's tax error?",
-      "back": "Promptly advise client of known error/omission and consequences; confidentiality generally remains applicable."
-    },
-    {
-      "id": "10-1",
-      "module": 10,
-      "front": "Who creates federal tax law and what interprets it?",
-      "back": "Congress enacts IRC; Treasury regulations interpret statutes; court decisions and administrative guidance also relevant."
-    },
-    {
-      "id": "10-2",
-      "module": 10,
-      "front": "What are the main IRS assessment limitation periods?",
-      "back": "Generally 3 years; 6 years for qualifying substantial income omission; unlimited for fraudulent return or failure to file."
-    },
-    {
-      "id": "10-3",
-      "module": 10,
-      "front": "What is the general refund claim deadline?",
-      "back": "Generally later of 3 years from return filing or 2 years from tax payment, subject to lookback limits."
-    },
-    {
-      "id": "10-4",
-      "module": 10,
-      "front": "What are the main IRS audit types?",
-      "back": "Correspondence, office or field examination; administrative appeals may be available."
-    },
-    {
-      "id": "10-5",
-      "module": 10,
-      "front": "Which forum generally permits a prepayment tax challenge?",
-      "back": "Generally contest a deficiency before paying; refund litigation generally requires payment (exceptions apply)."
-    },
-    {
-      "id": "10-6",
-      "module": 10,
-      "front": "What is the ordinary IRS collection period?",
-      "back": "Generally 10 years after assessment, subject to suspension/extension."
-    },
-    {
-      "id": "11-1",
-      "module": 11,
-      "front": "What is breach of contract and who may sue?",
-      "back": "Failure to perform contractual duties; client and qualifying intended beneficiary may sue."
-    },
-    {
-      "id": "11-2",
-      "module": 11,
-      "front": "What are the elements of negligence?",
-      "back": "Duty + breach + causation + damages."
-    },
-    {
-      "id": "11-3",
-      "module": 11,
-      "front": "What are the elements of fraud?",
-      "back": "Material misrepresentation, requisite intent, justifiable reliance and damages."
-    },
-    {
-      "id": "11-4",
-      "module": 11,
-      "front": "How does third-party accountant negligence liability vary?",
-      "back": "Ordinary negligence liability varies: privity, near-privity, foreseeable class or applicable jurisdiction standard."
-    },
-    {
-      "id": "11-5",
-      "module": 11,
-      "front": "What is the basic accountant confidentiality rule?",
-      "back": "Do not disclose client information without authority or applicable exception."
-    },
-    {
-      "id": "11-6",
-      "module": 11,
-      "front": "Who can discipline an accountant?",
-      "back": "State boards, professional bodies and federal authorities can sanction within their jurisdiction."
-    },
-    {
-      "id": "12-1",
-      "module": 12,
-      "front": "What are the core elements of a contract?",
-      "back": "Offer + acceptance + consideration + no applicable defense."
-    },
-    {
-      "id": "12-2",
-      "module": 12,
-      "front": "How do bilateral and unilateral contracts differ?",
-      "back": "Promise for promise vs promise for performance."
-    },
-    {
-      "id": "12-3",
-      "module": 12,
-      "front": "What are the mirror-image and mailbox rules?",
-      "back": "Common law generally mirror-image rule; mailbox rule may make acceptance effective at dispatch."
-    },
-    {
-      "id": "12-4",
-      "module": 12,
-      "front": "What constitutes valid consideration?",
-      "back": "Bargained-for legal value; past consideration and preexisting duties generally insufficient."
-    },
-    {
-      "id": "12-5",
-      "module": 12,
-      "front": "What agreements generally require writing under MYLEGS?",
-      "back": "MYLEGS: marriage consideration, impossible within one year, land, executor personal promise, goods ≥$500, suretyship."
-    },
-    {
-      "id": "12-6",
-      "module": 12,
-      "front": "What are common contract defenses?",
-      "back": "Fraud, duress, mistake, incapacity, illegality and unconscionability."
-    },
-    {
-      "id": "12-7",
-      "module": 12,
-      "front": "What is the distinction between void and voidable contracts?",
-      "back": "Void: unenforceable from inception. Voidable: protected party can generally avoid."
-    },
-    {
-      "id": "12-8",
-      "module": 12,
-      "front": "Which third-party beneficiaries can enforce rights?",
-      "back": "Intended beneficiaries may enforce qualifying rights; incidental beneficiaries generally cannot."
-    },
-    {
-      "id": "12-9",
-      "module": 12,
-      "front": "What is the distinction between assignment and delegation?",
-      "back": "Assign rights; delegate duties. Delegator generally remains liable absent novation."
-    },
-    {
-      "id": "12-10",
-      "module": 12,
-      "front": "What are common contract remedies and the mitigation rule?",
-      "back": "Compensatory, qualifying consequential/liquidated damages, restitution, specific performance; mitigate losses."
-    },
-    {
-      "id": "13-1",
-      "module": 13,
-      "front": "What transactions does UCC Article 2 govern?",
-      "back": "Movable tangible goods; both merchants and nonmerchants."
-    },
-    {
-      "id": "13-2",
-      "module": 13,
-      "front": "What are the firm-offer requirements and time limit?",
-      "back": "Signed written assurance by merchant may be irrevocable without consideration for up to 3 months."
-    },
-    {
-      "id": "13-3",
-      "module": 13,
-      "front": "How does UCC modification differ from common law?",
-      "back": "Good-faith modifications generally need no new consideration."
-    },
-    {
-      "id": "13-4",
-      "module": 13,
-      "front": "What is the UCC writing threshold and exceptions?",
-      "back": "Goods ≥$500 generally require signed writing; exceptions for specially manufactured goods, court admission and accepted goods/payment."
-    },
-    {
-      "id": "13-5",
-      "module": 13,
-      "front": "What is the merchant confirmation objection period?",
-      "back": "Receiving merchant generally has 10 days to object in writing."
-    },
-    {
-      "id": "13-6",
-      "module": 13,
-      "front": "How does UCC acceptance differ from common law?",
-      "back": "More flexible than common-law mirror-image rule; additional terms require separate analysis."
-    },
-    {
-      "id": "13-7",
-      "module": 13,
-      "front": "What is the UCC perfect tender rule?",
-      "back": "Buyer generally may reject nonconforming goods; cure and other exceptions apply."
-    },
-    {
-      "id": "13-8",
-      "module": 13,
-      "front": "Compare risk of loss in shipment and destination contracts.",
-      "back": "Shipment contract generally passes at delivery to carrier; destination contract generally at tender at destination."
-    },
-    {
-      "id": "13-9",
-      "module": 13,
-      "front": "What are the three major UCC warranties?",
-      "back": "Express; merchantability for merchant sellers; fitness for particular purpose when required knowledge/reliance exist."
-    },
-    {
-      "id": "13-10",
-      "module": 13,
-      "front": "What remedies are available to buyers and sellers?",
-      "back": "Buyer: cover/damages/eligible specific performance. Seller: resale/damages/qualifying action for price."
-    },
-    {
-      "id": "13-11",
-      "module": 13,
-      "front": "What is the general UCC sales statute of limitations?",
-      "back": "Generally 4 years for UCC sales contract."
-    },
-    {
-      "id": "14-1",
-      "module": 14,
-      "front": "How is an agency relationship created?",
-      "back": "Consent, on principal's behalf and subject to principal's control. Generally no consideration required."
-    },
-    {
-      "id": "14-2",
-      "module": 14,
-      "front": "What is actual authority?",
-      "back": "Express or implied authority granted by principal."
-    },
-    {
-      "id": "14-3",
-      "module": 14,
-      "front": "What creates apparent authority?",
-      "back": "Third party reasonably relies on principal's manifestations."
-    },
-    {
-      "id": "14-4",
-      "module": 14,
-      "front": "What is ratification?",
-      "back": "Principal adopts previously unauthorized transaction if requirements satisfied."
-    },
-    {
-      "id": "14-5",
-      "module": 14,
-      "front": "What duties does an agent owe the principal?",
-      "back": "Loyalty, obedience, reasonable care, accounting and disclosure."
-    },
-    {
-      "id": "14-6",
-      "module": 14,
-      "front": "How does disclosure affect agent contract liability?",
-      "back": "Disclosed principal: authorized agent generally not liable. Unidentified/undisclosed principal: agent may also be liable."
-    },
-    {
-      "id": "14-7",
-      "module": 14,
-      "front": "What is respondeat superior?",
-      "back": "Employer may be liable for employee's torts within scope of employment."
-    },
-    {
-      "id": "14-8",
-      "module": 14,
-      "front": "How can agency terminate and why does notice matter?",
-      "back": "Agreement, revocation or operation of law; notice may eliminate lingering apparent authority."
-    },
-    {
-      "id": "15-1",
-      "module": 15,
-      "front": "What are the three requirements for attachment?",
-      "back": "Value given + debtor rights in collateral + authenticated security agreement or qualifying possession/control."
-    },
-    {
-      "id": "15-2",
-      "module": 15,
-      "front": "What is perfection versus attachment?",
-      "back": "Attachment plus required perfection step; generally protects against competing third parties."
-    },
-    {
-      "id": "15-3",
-      "module": 15,
-      "front": "How can a security interest be perfected?",
-      "back": "Filing, possession, control, automatic perfection where allowed."
-    },
-    {
-      "id": "15-4",
-      "module": 15,
-      "front": "What is a PMSI and when is perfection automatic?",
-      "back": "Finances acquisition of collateral; consumer-goods PMSI generally automatically perfected, exceptions apply."
-    },
-    {
-      "id": "15-5",
-      "module": 15,
-      "front": "What is the general secured-creditor priority rule?",
-      "back": "Generally first to file or perfect among perfected interests; perfected usually beats unperfected."
-    },
-    {
-      "id": "15-6",
-      "module": 15,
-      "front": "What are important exceptions to general secured priority?",
-      "back": "PMSI and buyer-in-ordinary-course rules can override ordinary priority."
-    },
-    {
-      "id": "15-7",
-      "module": 15,
-      "front": "What can a secured creditor do after default?",
-      "back": "Repossess without breach of peace; commercially reasonable disposition."
-    },
-    {
-      "id": "15-8",
-      "module": 15,
-      "front": "How are collateral sale proceeds handled?",
-      "back": "Distribute according to statutory priority; account for surplus and possible deficiency."
-    },
-    {
-      "id": "16-1",
-      "module": 16,
-      "front": "What is Chapter 7 bankruptcy?",
-      "back": "Liquidation of nonexempt assets."
-    },
-    {
-      "id": "16-2",
-      "module": 16,
-      "front": "What is Chapter 11 bankruptcy?",
-      "back": "Reorganization, generally allowing continued operation."
-    },
-    {
-      "id": "16-3",
-      "module": 16,
-      "front": "What is Chapter 13 bankruptcy?",
-      "back": "Repayment plan for qualifying individuals with regular income."
-    },
-    {
-      "id": "16-4",
-      "module": 16,
-      "front": "What does the automatic stay do?",
-      "back": "Generally stops collection upon petition filing, subject to exceptions."
-    },
-    {
-      "id": "16-5",
-      "module": 16,
-      "front": "What is the bankruptcy trustee's role?",
-      "back": "Collect/distribute estate assets and avoid certain prior transfers."
-    },
-    {
-      "id": "16-6",
-      "module": 16,
-      "front": "What are the preferential transfer lookback periods?",
-      "back": "Generally 90 days; one year for insiders if statutory conditions met."
-    },
-    {
-      "id": "16-7",
-      "module": 16,
-      "front": "What post-petition property may enter the estate within 180 days?",
-      "back": "Certain inheritance, life insurance and divorce-related property acquired or entitlement arising within 180 days may enter estate."
-    },
-    {
-      "id": "16-8",
-      "module": 16,
-      "front": "What is the basic bankruptcy payment priority?",
-      "back": "Secured claims generally paid from collateral; priority unsecured before general unsecured."
-    },
-    {
-      "id": "16-9",
-      "module": 16,
-      "front": "Name common debts excepted from discharge.",
-      "back": "Certain taxes, domestic support, fraud debts and most student loans absent qualifying relief."
-    },
-    {
-      "id": "17-1",
-      "module": 17,
-      "front": "Who are the parties to suretyship?",
-      "back": "Creditor, principal debtor, surety/guarantor."
-    },
-    {
-      "id": "17-2",
-      "module": 17,
-      "front": "How do surety and guarantor obligations differ?",
-      "back": "Liability timing and extent depend on guarantee terms; surety generally directly liable upon default."
-    },
-    {
-      "id": "17-3",
-      "module": 17,
-      "front": "Does suretyship generally require a writing?",
-      "back": "Promise to pay another's debt generally requires writing under Statute of Frauds, subject to exceptions."
-    },
-    {
-      "id": "17-4",
-      "module": 17,
-      "front": "What is exoneration?",
-      "back": "Compel debtor to perform before surety pays, where available."
-    },
-    {
-      "id": "17-5",
-      "module": 17,
-      "front": "What is reimbursement?",
-      "back": "Recover qualifying payments from principal debtor."
-    },
-    {
-      "id": "17-6",
-      "module": 17,
-      "front": "What is subrogation?",
-      "back": "After satisfying obligation, acquire applicable creditor rights."
-    },
-    {
-      "id": "17-7",
-      "module": 17,
-      "front": "What is contribution?",
-      "back": "Recover excess proportionate payment from co-sureties."
-    },
-    {
-      "id": "17-8",
-      "module": 17,
-      "front": "What defenses may reduce surety liability?",
-      "back": "Unauthorized material modification, impaired collateral and other defenses can reduce/discharge liability."
-    },
-    {
-      "id": "18-1",
-      "module": 18,
-      "front": "What is a sole proprietorship's liability structure?",
-      "back": "One owner, no separate legal entity, generally unlimited personal liability."
-    },
-    {
-      "id": "18-2",
-      "module": 18,
-      "front": "What is a general partnership's liability structure?",
-      "back": "Two or more owners carry on business for profit; generally personal liability for partnership obligations."
-    },
-    {
-      "id": "18-3",
-      "module": 18,
-      "front": "Compare general and limited partners in an LP.",
-      "back": "General partner manages and generally has personal liability; limited partners generally protected."
-    },
-    {
-      "id": "18-4",
-      "module": 18,
-      "front": "What distinguishes an LLP?",
-      "back": "Statutory partnership liability protection; scope varies by jurisdiction."
-    },
-    {
-      "id": "18-5",
-      "module": 18,
-      "front": "What are the characteristics of an LLC?",
-      "back": "Limited liability, flexible management and flexible federal classification."
-    },
-    {
-      "id": "18-6",
-      "module": 18,
-      "front": "What is the basic corporate liability structure?",
-      "back": "Separate legal entity; shareholders generally limited liability."
-    },
-    {
-      "id": "18-7",
-      "module": 18,
-      "front": "Compare shareholders, directors and officers.",
-      "back": "Shareholders elect directors; directors oversee policy; officers manage operations."
-    },
-    {
-      "id": "18-8",
-      "module": 18,
-      "front": "What fiduciary duties apply to directors?",
-      "back": "Care and loyalty; business judgment rule may protect qualifying decisions."
-    },
-    {
-      "id": "18-9",
-      "module": 18,
-      "front": "When may a promoter be personally liable?",
-      "back": "May remain personally liable on preincorporation contracts absent release/novation."
-    },
-    {
-      "id": "18-10",
-      "module": 18,
-      "front": "What is the business dissolution sequence?",
-      "back": "Wind up, satisfy creditors, distribute remaining assets."
-    },
-    {
-      "id": "19-1",
-      "module": 19,
-      "front": "What are ordinary FICA rates per employee and employer?",
-      "back": "Employee and employer each generally 6.2% Social Security + 1.45% Medicare; wage limits and additional Medicare rules apply."
-    },
-    {
-      "id": "19-2",
-      "module": 19,
-      "front": "Who pays FUTA and what reduces it?",
-      "back": "Employer-paid federal unemployment tax; eligible state credits reduce effective rate."
-    },
-    {
-      "id": "19-3",
-      "module": 19,
-      "front": "What are the major employment regulation topics?",
-      "back": "Employee classification, wage rules and worker protections."
-    },
-    {
-      "id": "19-4",
-      "module": 19,
-      "front": "Compare Sherman and Clayton Acts.",
-      "back": "Sherman Act: anticompetitive agreements and monopolization. Clayton Act: specified practices and mergers."
-    },
-    {
-      "id": "19-5",
-      "module": 19,
-      "front": "What employer obligations arise under ACA?",
-      "back": "Applicable employer coverage obligations and reporting requirements."
-    },
-    {
-      "id": "19-6",
-      "module": 19,
-      "front": "What does the Foreign Corrupt Practices Act regulate?",
-      "back": "Prohibits qualifying foreign-official bribery; applicable accounting and internal control requirements."
+      "id": "1-65",
+      "module": 1,
+      "front": "What income thresholds apply to NIIT?",
+      "back": "3.8% on lesser of net investment income or excess MAGI over $200k single/HOH, $250k MFJ/QSS, $125k MFS."
     },
     {
       "id": "extra-1",
@@ -2415,6 +2325,168 @@
       "back": "Generally October 15 and June 15, respectively; payment/interest rules differ."
     },
     {
+      "id": "2-1",
+      "module": 2,
+      "front": "What is the adjusted basis formula?",
+      "back": "Cost + capital improvements − depreciation allowed or allowable."
+    },
+    {
+      "id": "2-2",
+      "module": 2,
+      "front": "What are the gain and loss bases for gifted property?",
+      "back": "Gain: donor basis; loss: lower of donor basis or gift-date FMV. Between dual bases: no gain/loss. Gift-tax basis adjustment may apply."
+    },
+    {
+      "id": "2-3",
+      "module": 2,
+      "front": "What is the inherited asset basis and holding period?",
+      "back": "Generally date-of-death FMV (alternate valuation may apply). Capital gain holding period generally long-term."
+    },
+    {
+      "id": "2-4",
+      "module": 2,
+      "front": "What is depreciation basis when converting personal property to business use?",
+      "back": "Depreciation basis generally lower of adjusted basis or FMV at conversion."
+    },
+    {
+      "id": "2-5",
+      "module": 2,
+      "front": "How do you calculate realized gain or loss?",
+      "back": "Amount realized − adjusted basis. Amount realized generally includes debt relief less selling expenses."
+    },
+    {
+      "id": "2-6",
+      "module": 2,
+      "front": "What are the capital gain holding periods and individual loss limit?",
+      "back": "Short-term ≤1 year; long-term >1 year. Individual net loss deduction $3,000 ($1,500 MFS); carry unused loss forward."
+    },
+    {
+      "id": "2-7",
+      "module": 2,
+      "front": "How do C corporations treat net capital losses?",
+      "back": "Offset capital gains only; generally carry back 3 years and forward 5 years."
+    },
+    {
+      "id": "2-8",
+      "module": 2,
+      "front": "What triggers a wash sale and what happens to loss?",
+      "back": "Loss generally disallowed when substantially identical securities acquired within 30 days before/after sale; generally added to replacement basis."
+    },
+    {
+      "id": "2-9",
+      "module": 2,
+      "front": "Distinguish §1221, §1231, §1245 and §1250.",
+      "back": "§1221 capital assets; §1231 qualifying business property held >1 year; §1245/1250 depreciation recapture rules."
+    },
+    {
+      "id": "2-10",
+      "module": 2,
+      "front": "What is the difference between realized and recognized gain?",
+      "back": "Realized gain differs from currently recognized gain. Review like-kind real property exchanges, involuntary conversions and related-party loss rules."
+    },
+    {
+      "id": "2-11",
+      "module": 2,
+      "front": "How are digital assets treated for tax purposes?",
+      "back": "Treated as property; sale or exchange may trigger taxable gain or loss."
+    },
+    {
+      "id": "2-12",
+      "module": 2,
+      "front": "What is the depreciation deduction order?",
+      "back": "§179 → bonus depreciation → regular MACRS."
+    },
+    {
+      "id": "2-13",
+      "module": 2,
+      "front": "What are the 2026 §179 limits?",
+      "back": "2026 maximum $2,560,000; dollar-for-dollar phaseout above $4,090,000 purchases. Business taxable-income limit; unused deduction may carry forward."
+    },
+    {
+      "id": "2-14",
+      "module": 2,
+      "front": "What is the bonus depreciation rate and income limitation?",
+      "back": "100% for qualifying property acquired and placed in service after Jan 19, 2025. May create NOL."
+    },
+    {
+      "id": "2-15",
+      "module": 2,
+      "front": "What are common MACRS recovery periods?",
+      "back": "Computers/vehicles generally 5 years; office furniture 7; residential rental 27.5; nonresidential real property 39."
+    },
+    {
+      "id": "2-16",
+      "module": 2,
+      "front": "When are the MACRS conventions used?",
+      "back": "Personal property half-year unless mid-quarter applies (>40% applicable basis final quarter). Real property mid-month."
+    },
+    {
+      "id": "2-17",
+      "module": 2,
+      "front": "What is the §197 amortization period?",
+      "back": "Qualifying acquired §197 intangibles generally amortized over 15 years."
+    },
+    {
+      "id": "2-18",
+      "module": 2,
+      "front": "How are capital gains and losses netted?",
+      "back": "Net short-term and long-term separately, then offset opposite signs. Individuals carry forward unused losses retaining character."
+    },
+    {
+      "id": "2-19",
+      "module": 2,
+      "front": "What is the main home gain exclusion?",
+      "back": "Generally $250,000 single/$500,000 qualifying joint; ownership and use for two of previous five years, subject to other requirements."
+    },
+    {
+      "id": "2-20",
+      "module": 2,
+      "front": "Are personal asset sale losses deductible?",
+      "back": "Generally no; gains generally taxable unless an exclusion applies."
+    },
+    {
+      "id": "2-21",
+      "module": 2,
+      "front": "How is a related-party sale loss treated?",
+      "back": "Generally disallowed; later qualifying buyer gain may be reduced by the disallowed loss, not below zero."
+    },
+    {
+      "id": "2-22",
+      "module": 2,
+      "front": "When is a worthless security loss recognized?",
+      "back": "Generally deemed sold on final day of year it becomes totally worthless."
+    },
+    {
+      "id": "2-23",
+      "module": 2,
+      "front": "What is character of a worthless nonbusiness debt?",
+      "back": "Short-term capital loss when bona fide debt is wholly worthless."
+    },
+    {
+      "id": "2-24",
+      "module": 2,
+      "front": "What does UNICAP require?",
+      "back": "Generally capitalize direct and allocable indirect production/acquisition costs; eligible small businesses exempt."
+    },
+    {
+      "id": "2-25",
+      "module": 2,
+      "front": "How does ADS differ from regular MACRS?",
+      "back": "Generally straight-line over prescribed ADS lives; required in specified circumstances or elective."
+    },
+    {
+      "id": "2-26",
+      "module": 2,
+      "front": "Domestic versus foreign research costs?",
+      "back": "Qualifying domestic research generally immediately deductible under updated law; foreign research generally amortized 15 years."
+    },
+    {
+      "id": "2-27",
+      "module": 2,
+      "front": "Cost versus percentage depletion?",
+      "back": "Cost: basis per recoverable unit times units sold; percentage: statutory percentage of gross income, subject to limits."
+    },
+    {
       "id": "extra-20",
       "module": 2,
       "front": "Which depreciation method can create an NOL: §179 or bonus?",
@@ -2427,6 +2499,96 @@
       "back": "Neither gain nor loss: sale is between dual bases."
     },
     {
+      "id": "3-1",
+      "module": 3,
+      "front": "What are the C-corp rate, return and extension form?",
+      "back": "Federal corporate rate 21%; Form 1120 generally April 15 for calendar year; Form 7004 extension."
+    },
+    {
+      "id": "3-2",
+      "module": 3,
+      "front": "Why is C-corp income subject to double taxation?",
+      "back": "Entity-level corporate tax; dividends generally taxed again to shareholders."
+    },
+    {
+      "id": "3-3",
+      "module": 3,
+      "front": "What are the dividends-received deduction percentages?",
+      "back": "Domestic corporate ownership <20%: 50%; 20% to <80%: 65%; qualifying affiliated ownership ≥80%: generally 100%."
+    },
+    {
+      "id": "3-4",
+      "module": 3,
+      "front": "What is the DRD taxable-income limitation and exception?",
+      "back": "Generally limited by corresponding percentage of taxable income, subject to NOL exception."
+    },
+    {
+      "id": "3-5",
+      "module": 3,
+      "front": "How are corporate NOLs generally used?",
+      "back": "Post-2017 losses generally carried forward indefinitely; generally up to 80% of taxable income, subject to exceptions."
+    },
+    {
+      "id": "3-6",
+      "module": 3,
+      "front": "What is the 2026 corporate charitable deduction band?",
+      "back": "2026 corporate charitable deduction generally applies to contributions within the 1%–10% adjusted taxable income band; special five-year carryforward rules."
+    },
+    {
+      "id": "3-7",
+      "module": 3,
+      "front": "What is the general §163(j) interest limitation?",
+      "back": "Business interest income + 30% adjusted taxable income + qualifying floor-plan financing interest; small business exception may apply."
+    },
+    {
+      "id": "3-8",
+      "module": 3,
+      "front": "How are corporate bad debts deducted for tax?",
+      "back": "Specific direct write-off generally required; book allowance method generally not permitted for tax."
+    },
+    {
+      "id": "3-9",
+      "module": 3,
+      "front": "How do you reconcile book income to taxable income?",
+      "back": "Add nondeductible book expenses/tax income absent from books. Subtract nontaxable book income/tax deductions not in books."
+    },
+    {
+      "id": "3-10",
+      "module": 3,
+      "front": "What are Schedules M-1, M-2 and M-3 for C-corps?",
+      "back": "M-1/M-3 reconcile book and tax income; M-2 analyzes unappropriated retained earnings (Form 1120)."
+    },
+    {
+      "id": "3-11",
+      "module": 3,
+      "front": "What are the AET and PHC tax rates?",
+      "back": "Accumulated earnings tax and personal holding company tax generally 20% when applicable."
+    },
+    {
+      "id": "3-12",
+      "module": 3,
+      "front": "How are corporate startup and organization costs deducted?",
+      "back": "Separate $5,000 initial deductions reduced above $50,000 each; remainder over 180 months."
+    },
+    {
+      "id": "3-13",
+      "module": 3,
+      "front": "What is DRD on $40,000 of qualifying dividends with 25% ownership?",
+      "back": "$26,000 before taxable-income limitation, unless NOL exception applies."
+    },
+    {
+      "id": "3-14",
+      "module": 3,
+      "front": "When do C corporations pay estimated taxes?",
+      "back": "Generally months 4, 6, 9 and 12 if expected tax ≥$500; large corporations have special rules."
+    },
+    {
+      "id": "3-15",
+      "module": 3,
+      "front": "What are typical M-1 adjustments?",
+      "back": "Add federal income tax, nondeductible expenses; subtract tax-exempt income and extra tax depreciation; reverse other book-tax differences."
+    },
+    {
       "id": "extra-22",
       "module": 3,
       "front": "A corporation owns 25% of a qualifying domestic corporation. What is the usual DRD percentage?",
@@ -2437,6 +2599,90 @@
       "module": 3,
       "front": "What is the C-corp capital loss carryback/forward period?",
       "back": "3 years back, 5 years forward; offset capital gains only."
+    },
+    {
+      "id": "4-1",
+      "module": 4,
+      "front": "What are the principal S-corp eligibility rules?",
+      "back": "Domestic entity, generally ≤100 eligible shareholders, one class of economic stock rights, generally no nonresident alien shareholders."
+    },
+    {
+      "id": "4-2",
+      "module": 4,
+      "front": "How and when is S status elected?",
+      "back": "Form 2553, generally within 2 months and 15 days from tax-year start; shareholder consent."
+    },
+    {
+      "id": "4-3",
+      "module": 4,
+      "front": "What return and deadline apply to S corps?",
+      "back": "Form 1120-S generally March 15 calendar year; Schedule K-1 reports shareholder allocations."
+    },
+    {
+      "id": "4-4",
+      "module": 4,
+      "front": "How are S-corp income and losses allocated?",
+      "back": "Generally per share per day."
+    },
+    {
+      "id": "4-5",
+      "module": 4,
+      "front": "How is S-corp stock basis adjusted?",
+      "back": "Beginning basis + contributions + income − distributions − nondeductible expenses − losses/deductions (general ordering)."
+    },
+    {
+      "id": "4-6",
+      "module": 4,
+      "front": "What creates S-corp shareholder debt basis?",
+      "back": "Bona fide direct shareholder loans create basis; third-party corporate debt or mere guarantees generally do not."
+    },
+    {
+      "id": "4-7",
+      "module": 4,
+      "front": "What order applies to S-corp loss limits?",
+      "back": "Stock and debt basis → at-risk → passive activity → other applicable individual limits."
+    },
+    {
+      "id": "4-8",
+      "module": 4,
+      "front": "How are S-corp distributions taxed without accumulated E&P?",
+      "back": "Without accumulated C-corp E&P, generally tax-free to stock basis; excess generally capital gain. Debt basis does not shelter distributions."
+    },
+    {
+      "id": "4-9",
+      "module": 4,
+      "front": "How does AAA differ from accumulated E&P?",
+      "back": "AAA tracks accumulated S-corp taxable earnings; AEP tracks C-corp earnings. If AEP exists, general distribution order: AAA, taxable dividend to extent of AEP, then remaining stock basis and capital gain; elections can alter order."
+    },
+    {
+      "id": "4-10",
+      "module": 4,
+      "front": "What can terminate an S election?",
+      "back": "Loss of eligibility or valid revocation may terminate S election; consider effective date and allocation."
+    },
+    {
+      "id": "4-11",
+      "module": 4,
+      "front": "Why are some S-corp K-1 items separately stated?",
+      "back": "Tax treatment depends on shareholder's circumstances, e.g. capital gains, charity and credits."
+    },
+    {
+      "id": "4-12",
+      "module": 4,
+      "front": "How are fringe benefits for >2% S-corp shareholders treated?",
+      "back": "Generally partner-like treatment; qualifying health premiums may be included in compensation with possible SE health deduction."
+    },
+    {
+      "id": "4-13",
+      "module": 4,
+      "front": "What happens after losses reduce S-corp debt basis?",
+      "back": "Subsequent net increases generally restore reduced debt basis before increasing stock basis."
+    },
+    {
+      "id": "4-14",
+      "module": 4,
+      "front": "What if S-corp repays a loan with reduced basis?",
+      "back": "Repayment exceeding adjusted debt basis may produce taxable gain."
     },
     {
       "id": "extra-24",
@@ -2457,10 +2703,190 @@
       "back": "Stock basis, then qualifying debt basis."
     },
     {
+      "id": "5-1",
+      "module": 5,
+      "front": "What return and due date apply to partnerships?",
+      "back": "Form 1065 generally March 15 calendar year; K-1 allocates items to partners."
+    },
+    {
+      "id": "5-2",
+      "module": 5,
+      "front": "What is the partnership tax-year selection hierarchy?",
+      "back": "Majority-interest year → common principal-partner year → least aggregate deferral; exceptions apply."
+    },
+    {
+      "id": "5-3",
+      "module": 5,
+      "front": "How is a partner's outside basis adjusted?",
+      "back": "Initial investment + income + increase in liability share − distributions − losses/expenses − decrease in liability share."
+    },
+    {
+      "id": "5-4",
+      "module": 5,
+      "front": "What is inside versus outside basis?",
+      "back": "Inside = partnership's basis in its assets; outside = partner's basis in partnership interest."
+    },
+    {
+      "id": "5-5",
+      "module": 5,
+      "front": "How is contributed partnership property generally treated?",
+      "back": "Generally no immediate gain/loss; carryover inside basis, with exceptions and liability adjustments."
+    },
+    {
+      "id": "5-6",
+      "module": 5,
+      "front": "What is a guaranteed payment and its tax treatment?",
+      "back": "Determined without regard to partnership income; generally ordinary income to recipient, deductible or capitalized by partnership."
+    },
+    {
+      "id": "5-7",
+      "module": 5,
+      "front": "Why must certain partnership items be separately stated?",
+      "back": "Items whose tax effect depends on partner circumstances: capital gains, charity, credits and similar items."
+    },
+    {
+      "id": "5-8",
+      "module": 5,
+      "front": "What is the partnership loss-limitation sequence?",
+      "back": "Outside basis → at-risk → passive activity → other applicable individual limits."
+    },
+    {
+      "id": "5-9",
+      "module": 5,
+      "front": "How do partnership liabilities affect outside basis?",
+      "back": "Allocated partnership liabilities can increase outside basis, unlike ordinary S-corp third-party debt."
+    },
+    {
+      "id": "5-10",
+      "module": 5,
+      "front": "Which elections are made by partnership?",
+      "back": "Generally accounting, inventory and depreciation methods, tax year, §179, installment treatment and §754."
+    },
+    {
+      "id": "5-11",
+      "module": 5,
+      "front": "What does §754 election do?",
+      "back": "Permits specified inside basis adjustments upon partnership interest transfer or property distribution."
+    },
+    {
+      "id": "5-12",
+      "module": 5,
+      "front": "How are partner health premiums treated?",
+      "back": "Generally guaranteed payment income, with possible self-employed health deduction FOR AGI."
+    },
+    {
+      "id": "5-13",
+      "module": 5,
+      "front": "When does a partnership cash distribution trigger gain?",
+      "back": "Cash including deemed cash from liability relief above outside basis generally triggers capital gain."
+    },
+    {
+      "id": "5-14",
+      "module": 5,
+      "front": "General basis of nonliquidating partnership property distribution?",
+      "back": "Partnership carryover basis, limited by remaining outside basis after cash; exceptions apply."
+    },
+    {
       "id": "extra-27",
       "module": 5,
       "front": "What effect does a reduction in a partner’s share of liabilities have?",
       "back": "Generally treated as a deemed cash distribution, reducing outside basis."
+    },
+    {
+      "id": "6-1",
+      "module": 6,
+      "front": "What is default federal classification for a single-member LLC?",
+      "back": "Generally disregarded entity by default."
+    },
+    {
+      "id": "6-2",
+      "module": 6,
+      "front": "What is default federal classification for a multi-member LLC?",
+      "back": "Generally partnership by default."
+    },
+    {
+      "id": "6-3",
+      "module": 6,
+      "front": "Which forms elect corporate or S classification?",
+      "back": "Form 8832 for eligible entity classification; Form 2553 for qualifying S election."
+    },
+    {
+      "id": "6-4",
+      "module": 6,
+      "front": "Is an LLC itself a unique federal tax classification?",
+      "back": "LLC is a legal entity structure, not automatically a separate federal tax classification."
+    },
+    {
+      "id": "7-1",
+      "module": 7,
+      "front": "Name typical qualifying exempt purposes.",
+      "back": "Qualifying religious, charitable, educational, scientific and other purposes under §501(c)."
+    },
+    {
+      "id": "7-2",
+      "module": 7,
+      "front": "How does an organization generally obtain exempt status?",
+      "back": "Appropriate organizational documents and operations; apply for recognition when required."
+    },
+    {
+      "id": "7-3",
+      "module": 7,
+      "front": "How do private foundations differ from public charities?",
+      "back": "Private foundations generally face additional compliance restrictions."
+    },
+    {
+      "id": "7-4",
+      "module": 7,
+      "front": "What activities restrict §501(c)(3) organizations?",
+      "back": "Private inurement prohibited for §501(c)(3); campaign intervention prohibited; lobbying limited."
+    },
+    {
+      "id": "7-5",
+      "module": 7,
+      "front": "When does nonfiling trigger automatic revocation?",
+      "back": "Failure to file required annual returns for three consecutive years generally causes automatic revocation."
+    },
+    {
+      "id": "7-6",
+      "module": 7,
+      "front": "What is the usual §501(c)(3) recognition process?",
+      "back": "Generally Form 1023 or eligible 1023-EZ; 27-month deadline for retroactive recognition, with exceptions."
+    },
+    {
+      "id": "7-7",
+      "module": 7,
+      "front": "Can a tax-exempt organization owe income tax?",
+      "back": "Yes, regularly conducted unrelated business activities may generate UBTI; Form 990-T when required."
+    },
+    {
+      "id": "8-1",
+      "module": 8,
+      "front": "What is tax nexus?",
+      "back": "Sufficient connection for jurisdiction to impose tax; qualifying physical or economic presence may establish nexus."
+    },
+    {
+      "id": "8-2",
+      "module": 8,
+      "front": "What is allocation of income?",
+      "back": "Direct assignment of nonbusiness income to appropriate jurisdiction."
+    },
+    {
+      "id": "8-3",
+      "module": 8,
+      "front": "What is apportionment of income?",
+      "back": "Divide multistate business income using state formula."
+    },
+    {
+      "id": "8-4",
+      "module": 8,
+      "front": "What is traditional three-factor apportionment?",
+      "back": "Average of sales, payroll and property factors; states may use different weighting or single sales factor."
+    },
+    {
+      "id": "8-5",
+      "module": 8,
+      "front": "What does P.L. 86-272 generally protect?",
+      "back": "Certain solicitation of tangible-goods orders approved and fulfilled outside state from state net income tax; not general sales tax protection."
     },
     {
       "id": "extra-28",
@@ -2469,10 +2895,358 @@
       "back": "Allocation assigns income directly; apportionment divides income by formula."
     },
     {
+      "id": "9-1",
+      "module": 9,
+      "front": "Compare entity filing deadlines.",
+      "back": "Individuals/C corporations generally 15th day of 4th month; partnerships/S corporations generally 15th day of 3rd month."
+    },
+    {
+      "id": "9-2",
+      "module": 9,
+      "front": "What is the general failure-to-file penalty?",
+      "back": "Generally 5% monthly, maximum 25%, with coordination and exceptions."
+    },
+    {
+      "id": "9-3",
+      "module": 9,
+      "front": "What is the general failure-to-pay penalty?",
+      "back": "Generally 0.5% monthly, maximum 25%, with exceptions."
+    },
+    {
+      "id": "9-4",
+      "module": 9,
+      "front": "What is the typical accuracy-related penalty?",
+      "back": "Generally 20% of qualifying underpayment."
+    },
+    {
+      "id": "9-5",
+      "module": 9,
+      "front": "What is the civil fraud penalty?",
+      "back": "Generally 75% of underpayment attributable to fraud."
+    },
+    {
+      "id": "9-6",
+      "module": 9,
+      "front": "What are the main tax position standards?",
+      "back": "Reasonable basis, substantial authority and more-likely-than-not are different standards; disclosure rules depend on position."
+    },
+    {
+      "id": "9-7",
+      "module": 9,
+      "front": "What is the FBAR reporting threshold?",
+      "back": "Generally required if aggregate foreign account value exceeds $10,000 at any time during calendar year."
+    },
+    {
+      "id": "9-8",
+      "module": 9,
+      "front": "What are key tax preparer responsibilities?",
+      "back": "PTIN, due diligence, signing, confidentiality and applicable retention requirements."
+    },
+    {
+      "id": "9-9",
+      "module": 9,
+      "front": "What topics are governed by Circular 230?",
+      "back": "Competence, diligence, conflicts, permissible fees, advice standards and client duties."
+    },
+    {
+      "id": "9-10",
+      "module": 9,
+      "front": "What must a practitioner do upon discovering a client's tax error?",
+      "back": "Promptly advise client of known error/omission and consequences; confidentiality generally remains applicable."
+    },
+    {
+      "id": "9-11",
+      "module": 9,
+      "front": "What are the relative tax position standards?",
+      "back": "Reasonable basis below substantial authority; more likely than not means >50%. Disclosure and special shelter rules matter."
+    },
+    {
+      "id": "9-12",
+      "module": 9,
+      "front": "What are reportable transactions?",
+      "back": "IRS-designated transactions requiring disclosure, including listed, confidential, contractual protection, certain losses and transactions of interest."
+    },
+    {
+      "id": "9-13",
+      "module": 9,
+      "front": "Can a preparer rely on client information?",
+      "back": "Generally in good faith, but inquire into obvious inconsistencies, errors or omissions."
+    },
+    {
+      "id": "9-14",
+      "module": 9,
+      "front": "Can a practitioner represent conflicting clients?",
+      "back": "Only when permitted by law, competent/diligent representation reasonably possible, and each affected client consents in writing."
+    },
+    {
+      "id": "9-15",
+      "module": 9,
+      "front": "What can excuse certain tax penalties?",
+      "back": "Reasonable cause and good faith, depending on the penalty and facts."
+    },
+    {
+      "id": "10-1",
+      "module": 10,
+      "front": "Who creates federal tax law and what interprets it?",
+      "back": "Congress enacts IRC; Treasury regulations interpret statutes; court decisions and administrative guidance also relevant."
+    },
+    {
+      "id": "10-2",
+      "module": 10,
+      "front": "What are the main IRS assessment limitation periods?",
+      "back": "Generally 3 years; 6 years for qualifying substantial income omission; unlimited for fraudulent return or failure to file."
+    },
+    {
+      "id": "10-3",
+      "module": 10,
+      "front": "What is the general refund claim deadline?",
+      "back": "Generally later of 3 years from return filing or 2 years from tax payment, subject to lookback limits."
+    },
+    {
+      "id": "10-4",
+      "module": 10,
+      "front": "What are the main IRS audit types?",
+      "back": "Correspondence, office or field examination; administrative appeals may be available."
+    },
+    {
+      "id": "10-5",
+      "module": 10,
+      "front": "Which forum generally permits a prepayment tax challenge?",
+      "back": "Generally contest a deficiency before paying; refund litigation generally requires payment (exceptions apply)."
+    },
+    {
+      "id": "10-6",
+      "module": 10,
+      "front": "What is the ordinary IRS collection period?",
+      "back": "Generally 10 years after assessment, subject to suspension/extension."
+    },
+    {
+      "id": "10-7",
+      "module": 10,
+      "front": "How long to petition Tax Court for deficiency?",
+      "back": "Generally 90 days, or 150 days if addressed outside US; special rules apply."
+    },
+    {
+      "id": "10-8",
+      "module": 10,
+      "front": "What is general small Tax Court case limit?",
+      "back": "$50,000 per tax year; simplified procedure, generally no appeal or precedent."
+    },
+    {
+      "id": "11-1",
+      "module": 11,
+      "front": "What is breach of contract and who may sue?",
+      "back": "Failure to perform contractual duties; client and qualifying intended beneficiary may sue."
+    },
+    {
+      "id": "11-2",
+      "module": 11,
+      "front": "What are the elements of negligence?",
+      "back": "Duty + breach + causation + damages."
+    },
+    {
+      "id": "11-3",
+      "module": 11,
+      "front": "What are the elements of fraud?",
+      "back": "Material misrepresentation, requisite intent, justifiable reliance and damages."
+    },
+    {
+      "id": "11-4",
+      "module": 11,
+      "front": "How does third-party accountant negligence liability vary?",
+      "back": "Ordinary negligence liability varies: privity, near-privity, foreseeable class or applicable jurisdiction standard."
+    },
+    {
+      "id": "11-5",
+      "module": 11,
+      "front": "What is the basic accountant confidentiality rule?",
+      "back": "Do not disclose client information without authority or applicable exception."
+    },
+    {
+      "id": "11-6",
+      "module": 11,
+      "front": "Who can discipline an accountant?",
+      "back": "State boards, professional bodies and federal authorities can sanction within their jurisdiction."
+    },
+    {
+      "id": "11-7",
+      "module": 11,
+      "front": "When can a CPA face criminal liability?",
+      "back": "Willful offenses such as aiding fraudulent returns or tax evasion; proof beyond reasonable doubt."
+    },
+    {
+      "id": "12-1",
+      "module": 12,
+      "front": "What are the core elements of a contract?",
+      "back": "Offer + acceptance + consideration + no applicable defense."
+    },
+    {
+      "id": "12-2",
+      "module": 12,
+      "front": "How do bilateral and unilateral contracts differ?",
+      "back": "Promise for promise vs promise for performance."
+    },
+    {
+      "id": "12-3",
+      "module": 12,
+      "front": "What are the mirror-image and mailbox rules?",
+      "back": "Common law generally mirror-image rule; mailbox rule may make acceptance effective at dispatch."
+    },
+    {
+      "id": "12-4",
+      "module": 12,
+      "front": "What constitutes valid consideration?",
+      "back": "Bargained-for legal value; past consideration and preexisting duties generally insufficient."
+    },
+    {
+      "id": "12-5",
+      "module": 12,
+      "front": "What agreements generally require writing under MYLEGS?",
+      "back": "MYLEGS: marriage consideration, impossible within one year, land, executor personal promise, goods ≥$500, suretyship."
+    },
+    {
+      "id": "12-6",
+      "module": 12,
+      "front": "What are common contract defenses?",
+      "back": "Fraud, duress, mistake, incapacity, illegality and unconscionability."
+    },
+    {
+      "id": "12-7",
+      "module": 12,
+      "front": "What is the distinction between void and voidable contracts?",
+      "back": "Void: unenforceable from inception. Voidable: protected party can generally avoid."
+    },
+    {
+      "id": "12-8",
+      "module": 12,
+      "front": "Which third-party beneficiaries can enforce rights?",
+      "back": "Intended beneficiaries may enforce qualifying rights; incidental beneficiaries generally cannot."
+    },
+    {
+      "id": "12-9",
+      "module": 12,
+      "front": "What is the distinction between assignment and delegation?",
+      "back": "Assign rights; delegate duties. Delegator generally remains liable absent novation."
+    },
+    {
+      "id": "12-10",
+      "module": 12,
+      "front": "What are common contract remedies and the mitigation rule?",
+      "back": "Compensatory, qualifying consequential/liquidated damages, restitution, specific performance; mitigate losses."
+    },
+    {
+      "id": "12-11",
+      "module": 12,
+      "front": "How does an offer terminate?",
+      "back": "Revocation, rejection, counteroffer, lapse, death/incapacity or illegality; exceptions for options."
+    },
+    {
+      "id": "12-12",
+      "module": 12,
+      "front": "What does parol evidence rule exclude?",
+      "back": "Prior or contemporaneous contradictory agreements to final integrated writing; exceptions include fraud, ambiguity and later modifications."
+    },
+    {
+      "id": "12-13",
+      "module": 12,
+      "front": "How may contract duties end?",
+      "back": "Performance, agreement, material breach, impossibility, frustration or operation of law where applicable."
+    },
+    {
+      "id": "12-14",
+      "module": 12,
+      "front": "When are liquidated damages enforceable?",
+      "back": "Reasonable estimate of difficult-to-measure damages, not penalty."
+    },
+    {
       "id": "extra-29",
       "module": 12,
       "front": "Assignment versus delegation?",
       "back": "Assignment transfers rights; delegation transfers performance of duties."
+    },
+    {
+      "id": "13-1",
+      "module": 13,
+      "front": "What transactions does UCC Article 2 govern?",
+      "back": "Movable tangible goods; both merchants and nonmerchants."
+    },
+    {
+      "id": "13-2",
+      "module": 13,
+      "front": "What are the firm-offer requirements and time limit?",
+      "back": "Signed written assurance by merchant may be irrevocable without consideration for up to 3 months."
+    },
+    {
+      "id": "13-3",
+      "module": 13,
+      "front": "How does UCC modification differ from common law?",
+      "back": "Good-faith modifications generally need no new consideration."
+    },
+    {
+      "id": "13-4",
+      "module": 13,
+      "front": "What is the UCC writing threshold and exceptions?",
+      "back": "Goods ≥$500 generally require signed writing; exceptions for specially manufactured goods, court admission and accepted goods/payment."
+    },
+    {
+      "id": "13-5",
+      "module": 13,
+      "front": "What is the merchant confirmation objection period?",
+      "back": "Receiving merchant generally has 10 days to object in writing."
+    },
+    {
+      "id": "13-6",
+      "module": 13,
+      "front": "How does UCC acceptance differ from common law?",
+      "back": "More flexible than common-law mirror-image rule; additional terms require separate analysis."
+    },
+    {
+      "id": "13-7",
+      "module": 13,
+      "front": "What is the UCC perfect tender rule?",
+      "back": "Buyer generally may reject nonconforming goods; cure and other exceptions apply."
+    },
+    {
+      "id": "13-8",
+      "module": 13,
+      "front": "Compare risk of loss in shipment and destination contracts.",
+      "back": "Shipment contract generally passes at delivery to carrier; destination contract generally at tender at destination."
+    },
+    {
+      "id": "13-9",
+      "module": 13,
+      "front": "What are the three major UCC warranties?",
+      "back": "Express; merchantability for merchant sellers; fitness for particular purpose when required knowledge/reliance exist."
+    },
+    {
+      "id": "13-10",
+      "module": 13,
+      "front": "What remedies are available to buyers and sellers?",
+      "back": "Buyer: cover/damages/eligible specific performance. Seller: resale/damages/qualifying action for price."
+    },
+    {
+      "id": "13-11",
+      "module": 13,
+      "front": "What is the general UCC sales statute of limitations?",
+      "back": "Generally 4 years for UCC sales contract."
+    },
+    {
+      "id": "13-12",
+      "module": 13,
+      "front": "When does risk pass without a carrier?",
+      "back": "Merchant seller: buyer receipt. Nonmerchant: tender, absent contrary terms or breach."
+    },
+    {
+      "id": "13-13",
+      "module": 13,
+      "front": "How are implied warranties disclaimed?",
+      "back": "Merchantability must generally be mentioned; written disclaimer conspicuous. Fitness disclaimer generally written/conspicuous; as-is may suffice."
+    },
+    {
+      "id": "13-14",
+      "module": 13,
+      "front": "What are main product liability theories?",
+      "back": "Negligence, warranty breach and strict products liability."
     },
     {
       "id": "extra-30",
@@ -2481,16 +3255,280 @@
       "back": "Common law generally requires consideration; UCC requires good faith."
     },
     {
+      "id": "14-1",
+      "module": 14,
+      "front": "How is an agency relationship created?",
+      "back": "Consent, on principal's behalf and subject to principal's control. Generally no consideration required."
+    },
+    {
+      "id": "14-2",
+      "module": 14,
+      "front": "What is actual authority?",
+      "back": "Express or implied authority granted by principal."
+    },
+    {
+      "id": "14-3",
+      "module": 14,
+      "front": "What creates apparent authority?",
+      "back": "Third party reasonably relies on principal's manifestations."
+    },
+    {
+      "id": "14-4",
+      "module": 14,
+      "front": "What is ratification?",
+      "back": "Principal adopts previously unauthorized transaction if requirements satisfied."
+    },
+    {
+      "id": "14-5",
+      "module": 14,
+      "front": "What duties does an agent owe the principal?",
+      "back": "Loyalty, obedience, reasonable care, accounting and disclosure."
+    },
+    {
+      "id": "14-6",
+      "module": 14,
+      "front": "How does disclosure affect agent contract liability?",
+      "back": "Disclosed principal: authorized agent generally not liable. Unidentified/undisclosed principal: agent may also be liable."
+    },
+    {
+      "id": "14-7",
+      "module": 14,
+      "front": "What is respondeat superior?",
+      "back": "Employer may be liable for employee's torts within scope of employment."
+    },
+    {
+      "id": "14-8",
+      "module": 14,
+      "front": "How can agency terminate and why does notice matter?",
+      "back": "Agreement, revocation or operation of law; notice may eliminate lingering apparent authority."
+    },
+    {
+      "id": "14-9",
+      "module": 14,
+      "front": "How to terminate lingering apparent authority?",
+      "back": "Actual notice to prior dealing parties; appropriate notice to others; exceptions apply."
+    },
+    {
+      "id": "15-1",
+      "module": 15,
+      "front": "What are the three requirements for attachment?",
+      "back": "Value given + debtor rights in collateral + authenticated security agreement or qualifying possession/control."
+    },
+    {
+      "id": "15-2",
+      "module": 15,
+      "front": "What is perfection versus attachment?",
+      "back": "Attachment plus required perfection step; generally protects against competing third parties."
+    },
+    {
+      "id": "15-3",
+      "module": 15,
+      "front": "How can a security interest be perfected?",
+      "back": "Filing, possession, control, automatic perfection where allowed."
+    },
+    {
+      "id": "15-4",
+      "module": 15,
+      "front": "What is a PMSI and when is perfection automatic?",
+      "back": "Finances acquisition of collateral; consumer-goods PMSI generally automatically perfected, exceptions apply."
+    },
+    {
+      "id": "15-5",
+      "module": 15,
+      "front": "What is the general secured-creditor priority rule?",
+      "back": "Generally first to file or perfect among perfected interests; perfected usually beats unperfected."
+    },
+    {
+      "id": "15-6",
+      "module": 15,
+      "front": "What are important exceptions to general secured priority?",
+      "back": "PMSI and buyer-in-ordinary-course rules can override ordinary priority."
+    },
+    {
+      "id": "15-7",
+      "module": 15,
+      "front": "What can a secured creditor do after default?",
+      "back": "Repossess without breach of peace; commercially reasonable disposition."
+    },
+    {
+      "id": "15-8",
+      "module": 15,
+      "front": "How are collateral sale proceeds handled?",
+      "back": "Distribute according to statutory priority; account for surplus and possible deficiency."
+    },
+    {
+      "id": "15-9",
+      "module": 15,
+      "front": "What are four categories of goods collateral?",
+      "back": "Consumer goods, equipment, farm products and inventory; determined by debtor use."
+    },
+    {
+      "id": "15-10",
+      "module": 15,
+      "front": "When must equipment PMSI be perfected for priority?",
+      "back": "Generally within 20 days of debtor receiving possession."
+    },
+    {
+      "id": "15-11",
+      "module": 15,
+      "front": "What is necessary for inventory PMSI priority?",
+      "back": "Perfect before debtor receives inventory; required advance notice to conflicting secured parties."
+    },
+    {
+      "id": "15-12",
+      "module": 15,
+      "front": "How long does standard financing statement last?",
+      "back": "Generally five years; continuation within last six months."
+    },
+    {
+      "id": "15-13",
+      "module": 15,
+      "front": "Can buyer in ordinary course take free of security interest?",
+      "back": "Generally yes, for interest created by seller; farm products exception."
+    },
+    {
       "id": "extra-31",
       "module": 15,
       "front": "Can a financing statement be filed before attachment?",
       "back": "Yes, but perfection generally requires attachment and the applicable perfection step."
     },
     {
+      "id": "16-1",
+      "module": 16,
+      "front": "What is Chapter 7 bankruptcy?",
+      "back": "Liquidation of nonexempt assets."
+    },
+    {
+      "id": "16-2",
+      "module": 16,
+      "front": "What is Chapter 11 bankruptcy?",
+      "back": "Reorganization, generally allowing continued operation."
+    },
+    {
+      "id": "16-3",
+      "module": 16,
+      "front": "What is Chapter 13 bankruptcy?",
+      "back": "Repayment plan for qualifying individuals with regular income."
+    },
+    {
+      "id": "16-4",
+      "module": 16,
+      "front": "What does the automatic stay do?",
+      "back": "Generally stops collection upon petition filing, subject to exceptions."
+    },
+    {
+      "id": "16-5",
+      "module": 16,
+      "front": "What is the bankruptcy trustee's role?",
+      "back": "Collect/distribute estate assets and avoid certain prior transfers."
+    },
+    {
+      "id": "16-6",
+      "module": 16,
+      "front": "What are the preferential transfer lookback periods?",
+      "back": "Generally 90 days; one year for insiders if statutory conditions met."
+    },
+    {
+      "id": "16-7",
+      "module": 16,
+      "front": "What post-petition property may enter the estate within 180 days?",
+      "back": "Certain inheritance, life insurance and divorce-related property acquired or entitlement arising within 180 days may enter estate."
+    },
+    {
+      "id": "16-8",
+      "module": 16,
+      "front": "What is the basic bankruptcy payment priority?",
+      "back": "Secured claims generally paid from collateral; priority unsecured before general unsecured."
+    },
+    {
+      "id": "16-9",
+      "module": 16,
+      "front": "Name common debts excepted from discharge.",
+      "back": "Certain taxes, domestic support, fraud debts and most student loans absent qualifying relief."
+    },
+    {
+      "id": "16-10",
+      "module": 16,
+      "front": "Which bankruptcy chapters allow involuntary petitions?",
+      "back": "Generally Chapters 7 and 11, not 13; debtor and creditor conditions apply."
+    },
+    {
+      "id": "16-11",
+      "module": 16,
+      "front": "What is the bankruptcy fraudulent transfer concept?",
+      "back": "Trustee may avoid qualifying intent-to-defraud or undervalue transfers with statutory conditions; federal lookback generally two years."
+    },
+    {
+      "id": "16-12",
+      "module": 16,
+      "front": "What transfers may be protected from preference avoidance?",
+      "back": "Ordinary course, contemporaneous new value, subsequent new value and other statutory exceptions."
+    },
+    {
+      "id": "16-13",
+      "module": 16,
+      "front": "What misconduct may deny Chapter 7 discharge?",
+      "back": "Concealment, false oath, unjustified record failures or disobeying court orders, among others."
+    },
+    {
       "id": "extra-32",
       "module": 16,
       "front": "Does Chapter 7 generally grant a discharge to corporations?",
       "back": "No. A Chapter 7 discharge is generally available to eligible individuals, not corporations."
+    },
+    {
+      "id": "17-1",
+      "module": 17,
+      "front": "Who are the parties to suretyship?",
+      "back": "Creditor, principal debtor, surety/guarantor."
+    },
+    {
+      "id": "17-2",
+      "module": 17,
+      "front": "How do surety and guarantor obligations differ?",
+      "back": "Liability timing and extent depend on guarantee terms; surety generally directly liable upon default."
+    },
+    {
+      "id": "17-3",
+      "module": 17,
+      "front": "Does suretyship generally require a writing?",
+      "back": "Promise to pay another's debt generally requires writing under Statute of Frauds, subject to exceptions."
+    },
+    {
+      "id": "17-4",
+      "module": 17,
+      "front": "What is exoneration?",
+      "back": "Compel debtor to perform before surety pays, where available."
+    },
+    {
+      "id": "17-5",
+      "module": 17,
+      "front": "What is reimbursement?",
+      "back": "Recover qualifying payments from principal debtor."
+    },
+    {
+      "id": "17-6",
+      "module": 17,
+      "front": "What is subrogation?",
+      "back": "After satisfying obligation, acquire applicable creditor rights."
+    },
+    {
+      "id": "17-7",
+      "module": 17,
+      "front": "What is contribution?",
+      "back": "Recover excess proportionate payment from co-sureties."
+    },
+    {
+      "id": "17-8",
+      "module": 17,
+      "front": "What defenses may reduce surety liability?",
+      "back": "Unauthorized material modification, impaired collateral and other defenses can reduce/discharge liability."
+    },
+    {
+      "id": "17-9",
+      "module": 17,
+      "front": "What does FDCPA prohibit?",
+      "back": "Covered consumer debt collectors cannot use harassment, deception or unfair practices."
     },
     {
       "id": "extra-33",
@@ -2503,6 +3541,192 @@
       "module": 17,
       "front": "Subrogation versus contribution?",
       "back": "Subrogation gives creditor rights; contribution recovers from co-sureties."
+    },
+    {
+      "id": "18-1",
+      "module": 18,
+      "front": "What is a sole proprietorship's liability structure?",
+      "back": "One owner, no separate legal entity, generally unlimited personal liability."
+    },
+    {
+      "id": "18-2",
+      "module": 18,
+      "front": "What is a general partnership's liability structure?",
+      "back": "Two or more owners carry on business for profit; generally personal liability for partnership obligations."
+    },
+    {
+      "id": "18-3",
+      "module": 18,
+      "front": "Compare general and limited partners in an LP.",
+      "back": "General partner manages and generally has personal liability; limited partners generally protected."
+    },
+    {
+      "id": "18-4",
+      "module": 18,
+      "front": "What distinguishes an LLP?",
+      "back": "Statutory partnership liability protection; scope varies by jurisdiction."
+    },
+    {
+      "id": "18-5",
+      "module": 18,
+      "front": "What are the characteristics of an LLC?",
+      "back": "Limited liability, flexible management and flexible federal classification."
+    },
+    {
+      "id": "18-6",
+      "module": 18,
+      "front": "What is the basic corporate liability structure?",
+      "back": "Separate legal entity; shareholders generally limited liability."
+    },
+    {
+      "id": "18-7",
+      "module": 18,
+      "front": "Compare shareholders, directors and officers.",
+      "back": "Shareholders elect directors; directors oversee policy; officers manage operations."
+    },
+    {
+      "id": "18-8",
+      "module": 18,
+      "front": "What fiduciary duties apply to directors?",
+      "back": "Care and loyalty; business judgment rule may protect qualifying decisions."
+    },
+    {
+      "id": "18-9",
+      "module": 18,
+      "front": "When may a promoter be personally liable?",
+      "back": "May remain personally liable on preincorporation contracts absent release/novation."
+    },
+    {
+      "id": "18-10",
+      "module": 18,
+      "front": "What is the business dissolution sequence?",
+      "back": "Wind up, satisfy creditors, distribute remaining assets."
+    },
+    {
+      "id": "18-11",
+      "module": 18,
+      "front": "When can partner bind partnership?",
+      "back": "Ordinary-course acts generally bind unless lack of authority known; extraordinary acts require authorization."
+    },
+    {
+      "id": "18-12",
+      "module": 18,
+      "front": "Is incoming partner personally liable for earlier debts?",
+      "back": "Generally no; partnership assets remain liable."
+    },
+    {
+      "id": "18-13",
+      "module": 18,
+      "front": "Does partner leaving always dissolve partnership?",
+      "back": "No. May continue with buyout; prior liabilities and notice rules remain relevant."
+    },
+    {
+      "id": "18-14",
+      "module": 18,
+      "front": "What is a joint venture?",
+      "back": "Limited undertaking with partnership-like rights and duties."
+    },
+    {
+      "id": "18-15",
+      "module": 18,
+      "front": "What doctrines address defective incorporation?",
+      "back": "De facto corporation and corporation by estoppel where recognized."
+    },
+    {
+      "id": "18-16",
+      "module": 18,
+      "front": "When can limited liability be lost?",
+      "back": "Exceptional misuse of entity, fraud, commingling or similar factors under state law."
+    },
+    {
+      "id": "18-17",
+      "module": 18,
+      "front": "What happens in statutory merger?",
+      "back": "Surviving corporation generally succeeds to assets/liabilities; approvals and possible appraisal rights."
+    },
+    {
+      "id": "19-1",
+      "module": 19,
+      "front": "What are ordinary FICA rates per employee and employer?",
+      "back": "Employee and employer each generally 6.2% Social Security + 1.45% Medicare; wage limits and additional Medicare rules apply."
+    },
+    {
+      "id": "19-2",
+      "module": 19,
+      "front": "Who pays FUTA and what reduces it?",
+      "back": "Employer FUTA generally 6% on first $7,000 wages per employee, with up to 5.4% state credit; 0.6% effective rate with full credit."
+    },
+    {
+      "id": "19-3",
+      "module": 19,
+      "front": "What are the major employment regulation topics?",
+      "back": "Employee classification, wage rules and worker protections."
+    },
+    {
+      "id": "19-4",
+      "module": 19,
+      "front": "Compare Sherman and Clayton Acts.",
+      "back": "Sherman Act: anticompetitive agreements and monopolization. Clayton Act: specified practices and mergers."
+    },
+    {
+      "id": "19-5",
+      "module": 19,
+      "front": "What employer obligations arise under ACA?",
+      "back": "Applicable employer coverage obligations and reporting requirements."
+    },
+    {
+      "id": "19-6",
+      "module": 19,
+      "front": "What does the Foreign Corrupt Practices Act regulate?",
+      "back": "Prohibits qualifying foreign-official bribery; applicable accounting and internal control requirements."
+    },
+    {
+      "id": "19-7",
+      "module": 19,
+      "front": "What is workers compensation?",
+      "back": "Generally no-fault benefits for work injuries, ordinarily exclusive remedy against employer; exceptions apply."
+    },
+    {
+      "id": "19-8",
+      "module": 19,
+      "front": "What protections do employment discrimination laws provide?",
+      "back": "Title VII protected classes; ADEA age 40+; ADA disability; Equal Pay Act sex-based pay discrimination; GINA genetic information."
+    },
+    {
+      "id": "19-9",
+      "module": 19,
+      "front": "What does OSHA do?",
+      "back": "Establishes and enforces workplace safety standards."
+    },
+    {
+      "id": "19-10",
+      "module": 19,
+      "front": "What is basic overtime requirement?",
+      "back": "Covered nonexempt employees generally earn 1.5 times regular rate for hours over 40 per workweek."
+    },
+    {
+      "id": "19-11",
+      "module": 19,
+      "front": "What does ERISA regulate?",
+      "back": "Minimum standards, fiduciary duties and protections for covered private employee benefit plans."
+    },
+    {
+      "id": "19-12",
+      "module": 19,
+      "front": "What is COBRA?",
+      "back": "Continuation of qualifying group health coverage after certain events, often 18 months, generally at participant expense."
+    },
+    {
+      "id": "19-13",
+      "module": 19,
+      "front": "Why does worker classification matter?",
+      "back": "Employers generally withhold payroll/income tax for employees; genuine contractors manage their own taxes. Control and relationship matter."
+    },
+    {
+      "id": "19-14",
+      "module": 19,
+      "front": "What are classic per se violations?",
+      "back": "Horizontal price fixing, bid rigging and market allocation."
     }
   ]
 }
