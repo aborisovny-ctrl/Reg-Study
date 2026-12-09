@@ -1,5 +1,5 @@
-const CACHE='reg-study-v7';
-const ASSETS=['./','./index.html','./reg-calculations.js?v=7','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='reg-study-v8';
+const ASSETS=['./','./index.html','./reg-calculations.js?v=8','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(ASSETS.map(a=>new Request(new URL(a,self.registration.scope),{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('reg-study-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
 self.addEventListener('fetch',e=>{
