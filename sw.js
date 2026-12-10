@@ -1,5 +1,5 @@
-const CACHE='reg-study-v11';
-const ASSETS=['./','./index.html','./reg-calculations.js?v=11','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='reg-study-v12';
+const ASSETS=['./','./index.html','./reg-calculations.js?v=12','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(ASSETS.map(a=>new Request(new URL(a,self.registration.scope),{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('reg-study-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
 self.addEventListener('fetch',e=>{
@@ -7,6 +7,7 @@ self.addEventListener('fetch',e=>{
  if(req.method!=='GET'||url.origin!==self.location.origin)return;
  const scope=new URL(self.registration.scope);
  if(!url.pathname.startsWith(scope.pathname))return;
+ if(url.pathname.endsWith('/reg-calculations.js')&&url.searchParams.get('v')==='12'){e.respondWith((async()=>{const c=await caches.open(CACHE);const cached=await c.match(req);if(cached)return cached;const response=await fetch(req,{cache:'no-cache'});if(response.ok)try{await c.put(req,response.clone())}catch{}return response})());return;}
  if(req.mode==='navigate'||url.pathname.endsWith('/reg-calculations.js')){
    e.respondWith((async()=>{
      const c=await caches.open(CACHE);
